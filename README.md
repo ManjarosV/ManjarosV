@@ -18,11 +18,17 @@
   <img src="https://img.shields.io/github/stars/ManjarosV?style=for-the-badge&color=6e40c9&labelColor=0d1117&label=ESTRELAS" alt="Estrelas"/>
 </a>
 
+<br/>
+
+<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">
+  <img src="https://img.shields.io/badge/LinkedIn-Gustavo%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
 </div>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="linha animada"/>
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Sobre mim
+## 👋 Sobre mim
 
 ```js
 const manjaros = {
@@ -32,6 +38,7 @@ const manjaros = {
     stack: ["Python", "C++", "JavaScript", "TypeScript"],
     aprendendo: ["Arquitetura de software", "Boas práticas de produto"],
     abertoPara: ["Emprego", "Freelance", "Colaboração em projetos"],
+    linkedin: "https://www.linkedin.com/in/gustavo-sousa-489666381/",
 };
 ```
 
@@ -167,13 +174,16 @@ const manjaros = {
 
 <div align="center">
 
+<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">
+  <img src="https://img.shields.io/badge/LinkedIn-Gustavo%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 <a href="https://github.com/ManjarosV">
   <img src="https://img.shields.io/badge/GitHub-ManjarosV-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=6E40C9&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Vamos+construir+algo+juntos%3F;Aberto+a+propostas+e+colabora%C3%A7%C3%B5es." alt="Mensagem de contato animada"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=6E40C9&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Vamos+construir+algo+juntos%3F;Aberto+a+propostas+e+colabora%C3%A7%C3%B5es.;Me+chama+no+LinkedIn!" alt="Mensagem de contato animada"/>
 
 </div>
 
