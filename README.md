@@ -32,25 +32,55 @@
 
 <br/>
 
-### `> whoami`
+### `>_ whoami`
 
-```yaml
-nome:        "V (ManjarosV)"
-local:       "Brasil"
-foco:        ["Apps Desktop", "Automação", "Web"]
-stack:       ["Python", "C++", "JavaScript", "TypeScript"]
-aprendendo:  ["Arquitetura de software", "Boas práticas de produto"]
-aberto_para: ["Emprego", "Freelance", "Colaboração em projetos"]
-contato:     "gustavosousaoliveiracup@gmail.com"
-linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
-```
+<div align="center">
+<table>
+  <tr>
+    <td align="right"><code>nome</code></td>
+    <td>V (ManjarosV)</td>
+  </tr>
+  <tr>
+    <td align="right"><code>local</code></td>
+    <td>Brasil</td>
+  </tr>
+  <tr>
+    <td align="right"><code>foco</code></td>
+    <td>Apps Desktop &nbsp;?&nbsp; Automa??o &nbsp;?&nbsp; Web</td>
+  </tr>
+  <tr>
+    <td align="right"><code>stack</code></td>
+    <td>Python &nbsp;?&nbsp; C++ &nbsp;?&nbsp; JavaScript &nbsp;?&nbsp; TypeScript</td>
+  </tr>
+  <tr>
+    <td align="right"><code>aprendendo</code></td>
+    <td>Arquitetura de software &nbsp;?&nbsp; Boas pr?ticas de produto</td>
+  </tr>
+  <tr>
+    <td align="right"><code>aberto_para</code></td>
+    <td>Emprego &nbsp;?&nbsp; Freelance &nbsp;?&nbsp; Colabora??o em projetos</td>
+  </tr>
+  <tr>
+    <td align="right"><code>contato</code></td>
+    <td><a href="mailto:gustavosousaoliveiracup@gmail.com">gustavosousaoliveiracup@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td align="right"><code>linkedin</code></td>
+    <td><a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">in/gustavo-sousa-489666381</a></td>
+  </tr>
+</table>
+</div>
 
-```txt
-[+] construo ferramentas que resolvem problemas reais
-[+] foco em UX limpa e engenharia prática
-[+] do zero ao deploy, com cuidado no detalhe
-[+] remoto / híbrido / presencial
-```
+<br/>
+
+<div align="center">
+  <samp>
+    [+] construo ferramentas que resolvem problemas reais<br/>
+    [+] foco em UX limpa e engenharia pr?tica<br/>
+    [+] do zero ao deploy, com cuidado no detalhe<br/>
+    [+] remoto / h?brido / presencial
+  </samp>
+</div>
 
 <br/>
 
