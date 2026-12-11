@@ -30,17 +30,42 @@
 
 ## 👋 Sobre mim
 
-```js
-const manjaros = {
-    nome: "V (ManjarosV)",
-    local: "Brasil",
-    foco: ["Apps Desktop", "Automação", "Web"],
-    stack: ["Python", "C++", "JavaScript", "TypeScript"],
-    aprendendo: ["Arquitetura de software", "Boas práticas de produto"],
-    abertoPara: ["Emprego", "Freelance", "Colaboração em projetos"],
-    linkedin: "https://www.linkedin.com/in/gustavo-sousa-489666381/",
-};
-```
+<div align="center">
+<table>
+  <tr>
+    <td><b>Nome</b></td>
+    <td>V (ManjarosV)</td>
+  </tr>
+  <tr>
+    <td><b>Local</b></td>
+    <td>Brasil</td>
+  </tr>
+  <tr>
+    <td><b>Foco</b></td>
+    <td>Apps Desktop · Automação · Web</td>
+  </tr>
+  <tr>
+    <td><b>Stack</b></td>
+    <td>Python · C++ · JavaScript · TypeScript</td>
+  </tr>
+  <tr>
+    <td><b>Aprendendo</b></td>
+    <td>Arquitetura de software · Boas práticas de produto</td>
+  </tr>
+  <tr>
+    <td><b>Aberto para</b></td>
+    <td>Emprego · Freelance · Colaboração em projetos</td>
+  </tr>
+  <tr>
+    <td><b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">gustavo-sousa-489666381</a></td>
+  </tr>
+  <tr>
+    <td><b>Email</b></td>
+    <td><a href="mailto:gustavosousaoliveiracup@gmail.com">gustavosousaoliveiracup@gmail.com</a></td>
+  </tr>
+</table>
+</div>
 
 - 🔭 Desenvolvendo projetos próprios com foco em **UX limpa** e **engenharia prática**.
 - 🖥️ Gosto de construir ferramentas que resolvem problemas reais (desktop, CLI, web).
@@ -175,7 +200,10 @@ const manjaros = {
 <div align="center">
 
 <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">
-  <img src="https://img.shields.io/badge/LinkedIn-Gustavo%20Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Gustavo_Sousa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:gustavosousaoliveiracup@gmail.com">
+  <img src="https://img.shields.io/badge/Email-gustavosousaoliveiracup%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://github.com/ManjarosV">
   <img src="https://img.shields.io/badge/GitHub-ManjarosV-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -183,7 +211,7 @@ const manjaros = {
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=6E40C9&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Vamos+construir+algo+juntos%3F;Aberto+a+propostas+e+colabora%C3%A7%C3%B5es.;Me+chama+no+LinkedIn!" alt="Mensagem de contato animada"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=1000&color=6E40C9&center=true&vCenter=true&repeat=true&width=520&height=45&lines=Vamos+construir+algo+juntos%3F;Aberto+a+propostas+e+colabora%C3%A7%C3%B5es.;Me+chama+no+LinkedIn+ou+por+email!" alt="Mensagem de contato animada"/>
 
 </div>
 
