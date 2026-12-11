@@ -26,43 +26,23 @@
 
 
 
-> whoami
+### `>_ whoami`
 
+```yaml
+nome:        "V (ManjarosV)"
+local:       "Brasil"
+foco:        ["Apps Desktop", "Automa??o", "Web"]
+stack:       ["Python", "C++", "JavaScript", "TypeScript"]
+aprendendo:  ["Arquitetura de software", "Boas pr?ticas de produto"]
+aberto_para: ["Emprego", "Freelance", "Colabora??o em projetos"]
+contato:     "gustavosousaoliveiracup@gmail.com"
+linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
 
-
-
-
-Nome
-V (ManjarosV)
-Localização
-Brasil
-Foco
-Aplicativos desktop · Automação · Web
-Tecnologias
-Python · C++ · JavaScript · TypeScript
-Estudando
-Arquitetura de software · Boas práticas de produto
-Disponível para
-Emprego · Freelance · Colaborações
-Contato
-E-mail · 
-
-LinkedIn
-
-
-
-
-•
-Construo ferramentas que resolvem problemas reais.
-
-•
-Priorizo UX limpa e engenharia prática.
-
-•
-Cuido de todo o processo, do zero ao deploy.
-
-•
-Aberto a oportunidades remotas, híbridas ou presenciais.
+# [+] construo ferramentas que resolvem problemas reais
+# [+] foco em UX limpa e engenharia pr?tica
+# [+] do zero ao deploy, com cuidado no detalhe
+# [+] remoto / h?brido / presencial
+```
 
 > stack --list
 
@@ -104,11 +84,11 @@ Aberto a oportunidades remotas, híbridas ou presenciais.
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ManjarosV/Ppe">Ppe</a></h3>
-      <p>Overlay desktop em C++/ImGui/DX11 para exibir fotos por cima da tela. Foco em performance e uso criativo (VTuber/overlay).</p>
+      <p>Plataforma web de estudos para prepara??o (UFG). Cronograma, disciplinas, question?rios e acompanhamento de progresso. Projeto de estudo.</p>
       <p>
-        <img src="https://img.shields.io/badge/C%2B%2B-0d0d0d?style=flat-square&amp;logo=cplusplus&amp;logoColor=a855f7" alt="C++"/>
-        <img src="https://img.shields.io/badge/ImGui-0d0d0d?style=flat-square&amp;logoColor=a855f7" alt="ImGui"/>
-        <img src="https://img.shields.io/badge/DirectX11-0d0d0d?style=flat-square&amp;logoColor=a855f7" alt="DX11"/>
+        <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&amp;logo=typescript&amp;logoColor=a855f7" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&amp;logo=react&amp;logoColor=a855f7" alt="React"/>
+        <img src="https://img.shields.io/badge/Vite-0d0d0d?style=flat-square&amp;logo=vite&amp;logoColor=a855f7" alt="Vite"/>
       </p>
       <a href="https://github.com/ManjarosV/Ppe">
         <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&amp;logoColor=white" alt="abrir repo"/>
