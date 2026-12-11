@@ -31,17 +31,17 @@
 ```yaml
 nome:        "V (ManjarosV)"
 local:       "Brasil"
-foco:        ["Apps Desktop", "Automa??o", "Web"]
+foco:        ["Apps Desktop", "Automação", "Web"]
 stack:       ["Python", "C++", "JavaScript", "TypeScript"]
-aprendendo:  ["Arquitetura de software", "Boas pr?ticas de produto"]
-aberto_para: ["Emprego", "Freelance", "Colabora??o em projetos"]
+aprendendo:  ["Arquitetura de software", "Boas práticas de produto"]
+aberto_para: ["Emprego", "Freelance", "Colaboração em projetos"]
 contato:     "gustavosousaoliveiracup@gmail.com"
 linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
 
 # [+] construo ferramentas que resolvem problemas reais
-# [+] foco em UX limpa e engenharia pr?tica
+# [+] foco em UX limpa e engenharia prática
 # [+] do zero ao deploy, com cuidado no detalhe
-# [+] remoto / h?brido / presencial
+# [+] remoto / híbrido / presencial
 ```
 
 > stack --list
@@ -84,7 +84,7 @@ linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/ManjarosV/Ppe">Ppe</a></h3>
-      <p>Plataforma web de estudos para prepara??o (UFG). Cronograma, disciplinas, question?rios e acompanhamento de progresso. Projeto de estudo.</p>
+      <p>Plataforma web de estudos para preparação (UFG). Cronograma, disciplinas, questionários e acompanhamento de progresso. Projeto de estudo.</p>
       <p>
         <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&amp;logo=typescript&amp;logoColor=a855f7" alt="TypeScript"/>
         <img src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&amp;logo=react&amp;logoColor=a855f7" alt="React"/>
