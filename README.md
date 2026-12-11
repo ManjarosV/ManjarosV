@@ -35,51 +35,54 @@
 ### `>_ whoami`
 
 <div align="center">
+
 <table>
   <tr>
-    <td align="right"><code>nome</code></td>
-    <td>V (ManjarosV)</td>
+    <td><sub><code>nome</code></sub></td>
+    <td><b>V (ManjarosV)</b></td>
   </tr>
   <tr>
-    <td align="right"><code>local</code></td>
+    <td><sub><code>local</code></sub></td>
     <td>Brasil</td>
   </tr>
   <tr>
-    <td align="right"><code>foco</code></td>
-    <td>Apps Desktop &nbsp;?&nbsp; Automa??o &nbsp;?&nbsp; Web</td>
+    <td><sub><code>foco</code></sub></td>
+    <td>Apps Desktop · Automação · Web</td>
   </tr>
   <tr>
-    <td align="right"><code>stack</code></td>
-    <td>Python &nbsp;?&nbsp; C++ &nbsp;?&nbsp; JavaScript &nbsp;?&nbsp; TypeScript</td>
+    <td><sub><code>stack</code></sub></td>
+    <td>Python · C++ · JavaScript · TypeScript</td>
   </tr>
   <tr>
-    <td align="right"><code>aprendendo</code></td>
-    <td>Arquitetura de software &nbsp;?&nbsp; Boas pr?ticas de produto</td>
+    <td><sub><code>aprendendo</code></sub></td>
+    <td>Arquitetura de software · Boas práticas de produto</td>
   </tr>
   <tr>
-    <td align="right"><code>aberto_para</code></td>
-    <td>Emprego &nbsp;?&nbsp; Freelance &nbsp;?&nbsp; Colabora??o em projetos</td>
+    <td><sub><code>aberto_para</code></sub></td>
+    <td>Emprego · Freelance · Colaboração em projetos</td>
   </tr>
   <tr>
-    <td align="right"><code>contato</code></td>
+    <td><sub><code>contato</code></sub></td>
     <td><a href="mailto:gustavosousaoliveiracup@gmail.com">gustavosousaoliveiracup@gmail.com</a></td>
   </tr>
   <tr>
-    <td align="right"><code>linkedin</code></td>
+    <td><sub><code>linkedin</code></sub></td>
     <td><a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">in/gustavo-sousa-489666381</a></td>
   </tr>
 </table>
+
 </div>
 
 <br/>
 
 <div align="center">
-  <samp>
-    [+] construo ferramentas que resolvem problemas reais<br/>
-    [+] foco em UX limpa e engenharia pr?tica<br/>
-    [+] do zero ao deploy, com cuidado no detalhe<br/>
-    [+] remoto / h?brido / presencial
-  </samp>
+  <img src="https://img.shields.io/badge/%5B%2B%5D-construo_ferramentas_que_resolvem_problemas_reais-0d0d0d?style=flat-square&labelColor=3b0764" alt=""/>
+  <br/>
+  <img src="https://img.shields.io/badge/%5B%2B%5D-foco_em_UX_limpa_e_engenharia_pr%C3%A1tica-0d0d0d?style=flat-square&labelColor=3b0764" alt=""/>
+  <br/>
+  <img src="https://img.shields.io/badge/%5B%2B%5D-do_zero_ao_deploy%2C_com_cuidado_no_detalhe-0d0d0d?style=flat-square&labelColor=3b0764" alt=""/>
+  <br/>
+  <img src="https://img.shields.io/badge/%5B%2B%5D-remoto_%2F_h%C3%ADbrido_%2F_presencial-0d0d0d?style=flat-square&labelColor=3b0764" alt=""/>
 </div>
 
 <br/>
