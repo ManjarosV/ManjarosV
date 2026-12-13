@@ -33,7 +33,7 @@ nome:        "V (ManjarosV)"
 local:       "Brasil"
 foco:        ["Apps Desktop", "Automação", "Web"]
 stack:       ["Python", "C++", "JavaScript", "TypeScript"]
-aprendendo:  ["Arquitetura de software", "Boas práticas de produto"]
+aprendendo:  ["Desenvolver Softwares com UI Limpa e otimizada", "Cybersegurança"]
 aberto_para: ["Emprego", "Freelance", "Colaboração em projetos"]
 contato:     "gustavosousaoliveiracup@gmail.com"
 linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
