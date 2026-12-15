@@ -68,7 +68,7 @@ linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
       </a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/ps5-interface">ps5-interface</a></h3>
+      <h3><a href="https://github.com/ManjarosV/nebula-station">Interface Nebula</a></h3>
       <p>Interface web inspirada na dashboard do PS5. Front-end focado em animações, composição visual e atenção a detalhes.</p>
       <p>
         <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=a855f7" alt="JavaScript"/>
