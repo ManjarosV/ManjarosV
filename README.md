@@ -27,8 +27,8 @@
 
 
 ### `>_ whoami`
-<
-```yaml
+
+```yaml<
 nome:        "V (ManjarosV)"
 local:       "Brasil"
 foco:        ["Apps Desktop", "Automação", "Web"]
