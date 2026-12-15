@@ -44,7 +44,7 @@ linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
 # [+] remoto / híbrido / presencial
 ```
 >
-> stack --list
+ stack --list
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,electron,vite,qt,html,css,git,github,linux,windows,vscode&amp;perline=8&amp;theme=dark" alt="stack"/>
