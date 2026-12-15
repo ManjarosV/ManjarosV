@@ -27,7 +27,7 @@
 
 
 ### `>_ whoami`
-
+<
 ```yaml
 nome:        "V (ManjarosV)"
 local:       "Brasil"
@@ -43,7 +43,7 @@ linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
 # [+] do zero ao deploy, com cuidado no detalhe
 # [+] remoto / híbrido / presencial
 ```
-
+>
 > stack --list
 
 <div align="center">
