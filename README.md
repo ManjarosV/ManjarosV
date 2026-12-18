@@ -58,7 +58,7 @@ Tecnologias: JavaScript, HTML, CSS.
 
 [Ver repositorio](https://github.com/ManjarosV/ps5-interface)
 
-<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do ps5-interface" />
+<img src="./assets/Animacao_GitHub.gif" width="100%" alt="Preview pendente do ps5-interface" />
 
 </td>
 </tr>
