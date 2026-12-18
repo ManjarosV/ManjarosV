@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <defs><style>
+    .o{fill:#0F0F1B}.p{fill:#7C3AED}.l{fill:#A78BFA}.w{fill:#EDE9FE}.g{fill:#22C55E}.k{fill:#F472B6}.d{fill:#4C1D95}
+    .float{animation:float 1.4s ease-in-out infinite}
+    @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+    .spark{animation:spark 0.8s steps(1,end) infinite}
+    @keyframes spark{0%,50%{opacity:1}50.1%,100%{opacity:0}}
+  </style></defs>
+  <!-- Magnemite-inspired floating magnet -->
+  <g class="float">
+    <!-- magnets left/right -->
+    <rect x="6" y="11" width="2" height="6" class="l"/>
+    <rect x="5" y="10" width="2" height="2" class="k"/>
+    <rect x="5" y="16" width="2" height="2" class="k"/>
+    <rect x="8" y="12" width="2" height="4" class="p"/>
+    <rect x="24" y="11" width="2" height="6" class="l"/>
+    <rect x="25" y="10" width="2" height="2" class="k"/>
+    <rect x="25" y="16" width="2" height="2" class="k"/>
+    <rect x="22" y="12" width="2" height="4" class="p"/>
+    <!-- body orb -->
+    <rect x="12" y="9" width="8" height="2" class="p"/>
+    <rect x="10" y="11" width="12" height="6" class="p"/>
+    <rect x="12" y="17" width="8" height="2" class="p"/>
+    <rect x="11" y="12" width="10" height="4" class="l"/>
+    <!-- eye -->
+    <rect x="14" y="12" width="4" height="4" class="w"/>
+    <rect x="15" y="13" width="2" height="2" class="o"/>
+    <rect x="15" y="13" width="1" height="1" class="g"/>
+    <!-- screw top/bottom -->
+    <rect x="15" y="7" width="2" height="2" class="d"/>
+    <rect x="15" y="19" width="2" height="2" class="d"/>
+  </g>
+  <!-- electric sparks -->
+  <g class="spark">
+    <rect x="4" y="8" width="1" height="2" class="g"/>
+    <rect x="3" y="9" width="1" height="1" class="g"/>
+    <rect x="27" y="18" width="1" height="2" class="g"/>
+    <rect x="28" y="19" width="1" height="1" class="g"/>
+  </g>
+  <rect x="11" y="24" width="10" height="1" fill="#4C1D95" opacity=".5"/>
+</svg>

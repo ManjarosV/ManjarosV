@@ -1,173 +1,150 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:3b0764,100:7c3aed&height=200&section=header&text=ManjarosV&fontSize=56&fontColor=e9d5ff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20de%20Software%20%7C%20Desktop%20%E2%80%A2%20Automa%C3%A7%C3%A3o%20%E2%80%A2%20Web&descAlignY=58&descSize=15&descColor=c4b5fd" width="100%" alt="header"/>
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&repeat=true&width=700&height=45&lines=Construindo+ferramentas+que+resolvem+problemas+reais.;Python+%7C+C%2B%2B+%7C+JavaScript+%2F+TypeScript;UX+limpa+%2B+engenharia+pr%C3%A1tica.;Aberto+a+emprego+%2F+freelance+%2F+collab." alt="typing"/>
-  </a>
-  <br/>
-  <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">
-    <img src="https://img.shields.io/badge/LinkedIn-Gustavo_Sousa-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=a855f7&labelColor=1a0b2e" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:gustavosousaoliveiracup@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contato-0d0d0d?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=1a0b2e" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/ManjarosV">
-    <img src="https://img.shields.io/badge/GitHub-ManjarosV-0d0d0d?style=for-the-badge&logo=github&logoColor=a855f7&labelColor=1a0b2e" alt="GitHub"/>
-  </a>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=ManjarosV&style=flat-square&color=7c3aed&label=views&labelColor=0d0d0d" alt="views"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/ManjarosV?style=flat-square&color=7c3aed&labelColor=0d0d0d&label=followers&logo=github&logoColor=c084fc" alt="followers"/>
-  &nbsp;
-  <img src="https://img.shields.io/github/stars/ManjarosV?style=flat-square&color=7c3aed&labelColor=0d0d0d&label=stars&affiliations=OWNER&logo=github&logoColor=c084fc" alt="stars"/>
+
+<img src="assets/hero.svg" alt="MANJAROSV — tela inicial estilo handheld retrô com nome em pixel e HUD de status" width="840" />
+
+<br/>
+
+<sub><code>LOCAL: BRASIL</code> &nbsp;·&nbsp; <code>FOCO: DESKTOP · AUTOMAÇÃO · WEB</code> &nbsp;·&nbsp; <code>STATUS: ABERTO A PROPOSTAS</code></sub>
+
 </div>
 
----
+<br/>
 
-### `>_ whoami`
+<img src="assets/divider.svg" alt="" width="100%" />
 
-```yaml
-nome:        "V (ManjarosV)"
-local:       "Brasil"
-foco:        ["Apps Desktop", "Automação", "Web"]
-stack:       ["Python", "C++", "JavaScript", "TypeScript"]
-aprendendo:  ["Desenvolver Softwares com UI Limpa e otimizada", "Cybersegurança"]
-aberto_para: ["Emprego", "Freelance", "Colaboração em projetos"]
-contato:     "gustavosousaoliveiracup@gmail.com"
-linkedin:    "https://www.linkedin.com/in/gustavo-sousa-489666381/"
+## <img src="assets/sec-01-sobre.svg" alt="Seção 01/05 — Sobre" width="720" />
 
-# [+] construo ferramentas que resolvem problemas reais
-# [+] foco em UX limpa e engenharia prática
-# [+] do zero ao deploy, com cuidado no detalhe
-# [+] remoto / híbrido / presencial
-```
+<table><tr>
+<td width="160" align="center" valign="top">
+<img src="assets/sprite-sobre.svg" alt="Sprite de companheiro pixelado andando no lugar" width="128" />
+</td>
+<td valign="top">
 
-> stack --list
+Construo software que resolve atrito real: apps desktop, automações e interfaces web que fazem o trabalho sem pedir atenção extra. Meu terreno principal é Python e C++, com JavaScript/TypeScript quando o produto pede navegador.
+
+Trato interface como parte da engenharia, não como camada de tinta. Alinho detalhe visual, fluxo e feedback para que a ferramenta seja clara no primeiro uso e previsível no centésimo.
+
+No momento estudo cibersegurança e práticas de UI limpa, levando os dois para dentro dos projetos pessoais. Prefiro código que dá para manter a soluções que só impressionam na demo.
+
+</td>
+</tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## <img src="assets/sec-02-stack.svg" alt="Seção 02/05 — Stack" width="720" />
+
+<table><tr>
+<td width="160" align="center" valign="top">
+<img src="assets/sprite-stack.svg" alt="Sprite pixelado de criatura digital estilo Porygon, tema stack" width="128" />
+</td>
+<td valign="top">
+
+**Desktop**  
+Python · C++ · PyQt6 · Electron
+
+**Web**  
+TypeScript · JavaScript · React · Vite · HTML · CSS
+
+**Ferramentas**  
+Git · Linux · Shell · automação com scripts
+
+</td>
+</tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## <img src="assets/sec-03-projetos.svg" alt="Seção 03/05 — Projetos" width="720" />
+
+<table><tr>
+<td width="160" align="center" valign="top">
+<img src="assets/sprite-projetos.svg" alt="Sprite pixelado espacial estilo Minior/Cleffa, tema projetos" width="128" />
+</td>
+<td valign="top">
+
+### NebulaAI
+Cliente desktop para conversar com modelos via OpenRouter/Gemini, com histórico local e configuração dentro do próprio app.
+
+`Python` · `PyQt6` · `OpenRouter/Gemini`
+
+<img src="assets/preview-placeholder.svg" alt="Prévia do NebulaAI em execução (substituir por GIF real)" width="100%" />
+
+<!-- Substituir por: <img src="assets/preview-nebulaai.gif" alt="NebulaAI rodando no desktop" width="100%" /> -->
+
+[Repositório](https://github.com/ManjarosV/NebulaAI)
+
+<br/>
+
+### ps5-interface
+Launcher de jogos para PC com navegação no controle e interface inspirada no console, feito para usar na sala sem lutar com o mouse.
+
+`JavaScript` · `Electron` · `Node.js`
+
+<img src="assets/preview-placeholder.svg" alt="Prévia da interface PS5 em execução (substituir por GIF real)" width="100%" />
+
+<!-- Substituir por: <img src="assets/preview-ps5.gif" alt="Interface PS5 rodando" width="100%" /> -->
+
+[Repositório](https://github.com/ManjarosV/ps5-interface)
+
+<br/>
+
+### nebula-station
+Central de jogos para PC com visual de console que detecta jogos instalados e ROMs automaticamente.
+
+`JavaScript` · `Web`
+
+[Repositório](https://github.com/ManjarosV/nebula-station)
+
+</td>
+</tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## <img src="assets/sec-04-agora.svg" alt="Seção 04/05 — Agora" width="720" />
+
+<table><tr>
+<td width="160" align="center" valign="top">
+<img src="assets/sprite-agora.svg" alt="Sprite pixelado flutuante estilo Magnemite, tema agora" width="128" />
+</td>
+<td valign="top">
+
+<img src="assets/dialog.svg" alt="Caixa de diálogo: Construa com intenção. Pola com paciência." width="100%" />
+
+- Aprofundando fundamentos de cibersegurança (redes, hardening e análise de superfície).
+- Refinando UI de apps desktop: navegação por teclado/controle e feedback visual limpo.
+- Polindo os launchers estilo console (ps5-interface / nebula-station) com foco em uso real.
+
+</td>
+</tr></table>
+
+<img src="assets/divider.svg" alt="" width="100%" />
+
+## <img src="assets/sec-05-contato.svg" alt="Seção 05/05 — Contato" width="720" />
+
+<table><tr>
+<td width="160" align="center" valign="top">
+<img src="assets/sprite-contato.svg" alt="Sprite pixelado com balão de fala, tema contato" width="160" />
+</td>
+<td valign="top">
+
+Aberto a propostas, emprego, freelance e colaborações.
+
+<br/>
+
+<a href="https://github.com/ManjarosV"><img src="assets/icon-github.svg" alt="GitHub" width="28" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="assets/icon-linkedin.svg" alt="LinkedIn" width="28" /></a>&nbsp;&nbsp;
+<a href="mailto:gustavosousaoliveiracup@gmail.com"><img src="assets/icon-email.svg" alt="E-mail" width="28" /></a>
+
+<br/>
+
+<sub><a href="https://github.com/ManjarosV">github.com/ManjarosV</a> · <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">LinkedIn</a> · <a href="mailto:gustavosousaoliveiracup@gmail.com">gustavosousaoliveiracup@gmail.com</a></sub>
+
+</td>
+</tr></table>
+
+<br/>
+
+<img src="assets/footer.svg" alt="Barra de status de rodapé: SAVE OK — © 2026 MANJAROSV" width="100%" />
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,react,nodejs,electron,vite,qt,html,css,git,github,linux,windows,vscode&perline=8&theme=dark" alt="stack"/>
+<sub><code>HP █████████░░░</code> &nbsp; <code>build: stable</code> &nbsp; <code>theme: pokedex-terminal</code></sub>
 </div>
-
----
-
-> ls ./projects --featured
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/NebulaAI">NebulaAI</a></h3>
-      <p>App desktop em Python/PyQt6 para chat com IA via OpenRouter. Interface moderna, foco em UX limpa e fluxo rápido.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=a855f7" alt="Python"/>
-        <img src="https://img.shields.io/badge/PyQt6-0d0d0d?style=flat-square&logo=qt&logoColor=a855f7" alt="PyQt6"/>
-        <img src="https://img.shields.io/badge/Desktop-0d0d0d?style=flat-square&logo=windows11&logoColor=a855f7" alt="Desktop"/>
-      </p>
-      <a href="https://github.com/ManjarosV/NebulaAI">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/nebula-station">Interface Nebula</a></h3>
-      <p>Interface web inspirada na dashboard do PS5. Front-end focado em animações, composição visual e atenção a detalhes.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=a855f7" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/CSS-0d0d0d?style=flat-square&logo=css3&logoColor=a855f7" alt="CSS"/>
-        <img src="https://img.shields.io/badge/UI-0d0d0d?style=flat-square&logo=figma&logoColor=a855f7" alt="UI"/>
-      </p>
-      <a href="https://github.com/ManjarosV/ps5-interface">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/Ppe">Ppe</a></h3>
-      <p>Plataforma web de estudos para preparação (UFG). Cronograma, disciplinas, questionários e acompanhamento de progresso. Projeto de estudo.</p>
-      <p>
-        <img src="https://img.shields.io/badge/TypeScript-0d0d0d?style=flat-square&logo=typescript&logoColor=a855f7" alt="TypeScript"/>
-        <img src="https://img.shields.io/badge/React-0d0d0d?style=flat-square&logo=react&logoColor=a855f7" alt="React"/>
-        <img src="https://img.shields.io/badge/Vite-0d0d0d?style=flat-square&logo=vite&logoColor=a855f7" alt="Vite"/>
-      </p>
-      <a href="https://github.com/ManjarosV/Ppe">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/Remover-Pass-Python">Remover-Pass-Python</a></h3>
-      <p>Utilitário em Python para automatizar a remoção de senha de PDFs. Ferramenta direta, prática, orientada a tarefa real.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=a855f7" alt="Python"/>
-        <img src="https://img.shields.io/badge/Automation-0d0d0d?style=flat-square&logo=gnubash&logoColor=a855f7" alt="Automation"/>
-        <img src="https://img.shields.io/badge/CLI-0d0d0d?style=flat-square&logo=windowsterminal&logoColor=a855f7" alt="CLI"/>
-      </p>
-      <a href="https://github.com/ManjarosV/Remover-Pass-Python">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/Siap-Extension-Private">Siap-Extension-Private</a></h3>
-      <p>Automação/extensão web com releases. Projeto voltado a produtividade e integração com fluxo real de uso.</p>
-      <p>
-        <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=a855f7" alt="JavaScript"/>
-        <img src="https://img.shields.io/badge/Web-0d0d0d?style=flat-square&logo=googlechrome&logoColor=a855f7" alt="Web"/>
-        <img src="https://img.shields.io/badge/Automation-0d0d0d?style=flat-square&logo=gnubash&logoColor=a855f7" alt="Automation"/>
-      </p>
-      <a href="https://github.com/ManjarosV/Siap-Extension-Private">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/ManjarosV/tamako">tamako</a></h3>
-      <p>Projeto de tradução/legendas (PT-BR) + addon para Kodi. Trabalho de organização, entrega e documentação.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=a855f7" alt="Python"/>
-        <img src="https://img.shields.io/badge/Kodi-0d0d0d?style=flat-square&logo=kodi&logoColor=a855f7" alt="Kodi"/>
-        <img src="https://img.shields.io/badge/Docs-0d0d0d?style=flat-square&logo=markdown&logoColor=a855f7" alt="Docs"/>
-      </p>
-      <a href="https://github.com/ManjarosV/tamako">
-        <img src="https://img.shields.io/badge/abrir_repo_%E2%86%92-7c3aed?style=for-the-badge&logoColor=white" alt="abrir repo"/>
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-> stats --github
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ManjarosV&theme=midnight_purple" width="100%" alt="profile details"/>
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ManjarosV&theme=midnight_purple" height="170" alt="stats"/>
-  &nbsp;
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ManjarosV&theme=midnight_purple" height="170" alt="repos per language"/>
-  <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ManjarosV&theme=midnight_purple" height="170" alt="most commit language"/>
-  &nbsp;
-  <img src="https://streak-stats.demolab.com?user=ManjarosV&hide_border=true&background=0D0D0D&ring=7C3AED&fire=C084FC&currStreakLabel=C084FC&sideLabels=D4D4D8&currStreakNum=E9D5FF&sideNums=D4D4D8&dates=71717A" height="170" alt="streak"/>
-</div>
-
----
-
-> contact
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">
-    <img src="https://img.shields.io/badge/LinkedIn-gustavo--sousa-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=a855f7&labelColor=1a0b2e" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:gustavosousaoliveiracup@gmail.com">
-    <img src="https://img.shields.io/badge/Email-gustavosousaoliveiracup%40gmail.com-0d0d0d?style=for-the-badge&logo=gmail&logoColor=a855f7&labelColor=1a0b2e" alt="Email"/>
-  </a>
-  &nbsp;
-  <a href="https://github.com/ManjarosV">
-    <img src="https://img.shields.io/badge/GitHub-ManjarosV-0d0d0d?style=for-the-badge&logo=github&logoColor=a855f7&labelColor=1a0b2e" alt="GitHub"/>
-  </a>
-  <br/><br/>
-  <sub><code>aberto a propostas · emprego · freelance · collab</code></sub>
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,40:3b0764,100:7c3aed&height=110&section=footer" width="100%" alt="footer"/>

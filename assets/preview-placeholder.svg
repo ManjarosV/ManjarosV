@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" shape-rendering="crispEdges">
+  <defs><style>
+    .bg{fill:#0F0F1B}.p{fill:#1E1B4B}.t{font:12px 'Courier New',monospace;fill:#A78BFA;letter-spacing:2px}
+    .s{font:10px 'Courier New',monospace;fill:#4C1D95;letter-spacing:1px}
+  </style>
+  <pattern id="g" x="0" y="0" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect width="16" height="16" fill="none" stroke="#1E1B4B" stroke-width="1"/>
+  </pattern></defs>
+  <rect class="bg" width="720" height="180"/>
+  <rect fill="url(#g)" width="720" height="180" opacity=".5"/>
+  <rect x="16" y="16" width="688" height="148" class="p" fill="none" stroke="#4C1D95" stroke-width="2"/>
+  <rect x="22" y="22" width="676" height="136" fill="none" stroke="#7C3AED" stroke-width="1" opacity=".4"/>
+  <text class="t" x="360" y="92" text-anchor="middle">[ PREVIEW SLOT ]</text>
+  <text class="s" x="360" y="114" text-anchor="middle">substitua por assets/preview-&lt;projeto&gt;.gif</text>
+  <rect x="340" y="60" width="8" height="8" fill="#7C3AED"/><rect x="352" y="60" width="8" height="8" fill="#A78BFA"/><rect x="364" y="60" width="8" height="8" fill="#7C3AED"/>
+</svg>

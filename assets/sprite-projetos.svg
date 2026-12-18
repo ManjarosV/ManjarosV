@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <defs><style>
+    .o{fill:#0F0F1B}.p{fill:#7C3AED}.l{fill:#A78BFA}.w{fill:#EDE9FE}.g{fill:#22C55E}.k{fill:#F472B6}.d{fill:#4C1D95}
+    .spin{animation:twinkle 1.2s steps(2,end) infinite}
+    @keyframes twinkle{0%,50%{transform:translateY(0)}50.1%,100%{transform:translateY(-1px)}}
+    .s1{animation:blink 1.2s steps(1,end) infinite}.s2{animation:blink 1.2s steps(1,end) infinite .6s}
+    @keyframes blink{0%,50%{opacity:1}50.1%,100%{opacity:.2}}
+  </style></defs>
+  <!-- space/star sprite (Minior/Cleffa inspired) -->
+  <g class="spin">
+    <!-- core star body -->
+    <rect x="14" y="8" width="4" height="1" class="k"/>
+    <rect x="12" y="9" width="8" height="1" class="k"/>
+    <rect x="11" y="10" width="10" height="6" class="p"/>
+    <rect x="12" y="11" width="8" height="4" class="l"/>
+    <rect x="12" y="16" width="8" height="1" class="k"/>
+    <rect x="14" y="17" width="4" height="1" class="k"/>
+    <!-- points -->
+    <rect x="9" y="12" width="2" height="2" class="k"/>
+    <rect x="21" y="12" width="2" height="2" class="k"/>
+    <rect x="15" y="6" width="2" height="2" class="k"/>
+    <rect x="15" y="18" width="2" height="2" class="k"/>
+    <!-- face -->
+    <rect x="13" y="12" width="2" height="2" class="w"/>
+    <rect x="17" y="12" width="2" height="2" class="w"/>
+    <rect x="14" y="13" width="1" height="1" class="o"/>
+    <rect x="18" y="13" width="1" height="1" class="o"/>
+    <rect x="15" y="15" width="2" height="1" class="k"/>
+  </g>
+  <!-- sparkles around -->
+  <rect class="s1" x="7" y="8" width="1" height="1" class="w"/>
+  <rect class="s2" x="24" y="9" width="1" height="1" class="w"/>
+  <rect class="s1" x="25" y="18" width="1" height="1" class="g"/>
+  <rect class="s2" x="6" y="17" width="1" height="1" class="g"/>
+  <rect class="s1" x="16" y="22" width="1" height="1" class="w"/>
+  <rect x="12" y="24" width="8" height="1" fill="#4C1D95" opacity=".5"/>
+</svg>

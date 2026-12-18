@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="16" viewBox="0 0 800 16" shape-rendering="crispEdges">
+  <defs><style>
+    .a{fill:#4C1D95}.b{fill:#7C3AED}.c{fill:#A78BFA}.g{fill:#22C55E}.p{fill:#F472B6}
+  </style></defs>
+  <rect width="800" height="16" fill="#0F0F1B"/>
+  <!-- pixel block line -->
+  <g transform="translate(20,6)">
+    <rect x="0" y="0" width="4" height="4" class="a"/>
+    <rect x="8" y="0" width="4" height="4" class="b"/>
+    <rect x="16" y="0" width="4" height="4" class="c"/>
+    <rect x="24" y="0" width="4" height="4" class="b"/>
+    <rect x="32" y="0" width="4" height="4" class="a"/>
+    <rect x="40" y="0" width="680" height="2" y2="1" fill="#4C1D95" y="1"/>
+    <rect x="360" y="-1" width="6" height="6" class="g"/>
+    <rect x="370" y="0" width="4" height="4" class="p"/>
+    <rect x="380" y="0" width="4" height="4" class="g" opacity=".6"/>
+    <rect x="720" y="0" width="4" height="4" class="a"/>
+    <rect x="728" y="0" width="4" height="4" class="b"/>
+    <rect x="736" y="0" width="4" height="4" class="c"/>
+    <rect x="744" y="0" width="4" height="4" class="b"/>
+    <rect x="752" y="0" width="4" height="4" class="a"/>
+  </g>
+</svg>

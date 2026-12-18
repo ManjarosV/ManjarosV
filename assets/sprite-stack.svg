@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <defs><style>
+    .o{fill:#0F0F1B}.p{fill:#7C3AED}.l{fill:#A78BFA}.w{fill:#EDE9FE}.g{fill:#22C55E}.k{fill:#F472B6}
+    .f1{animation:step 0.5s steps(1,end) infinite}.f2{animation:step 0.5s steps(1,end) infinite reverse}
+    @keyframes step{0%,50%{opacity:1}50.1%,100%{opacity:0}}
+    .glitch{animation:glitch 2s steps(2,end) infinite}
+    @keyframes glitch{0%,90%{transform:translateX(0)}92%{transform:translateX(1px)}94%{transform:translateX(-1px)}96%,100%{transform:translateX(0)}}
+  </style></defs>
+  <!-- Porygon-inspired digital sprite -->
+  <g class="glitch">
+    <!-- body geometric -->
+    <rect x="11" y="8" width="10" height="2" class="p"/>
+    <rect x="10" y="10" width="12" height="8" class="p"/>
+    <rect x="11" y="11" width="10" height="6" class="l"/>
+    <!-- beak / nose -->
+    <rect x="20" y="13" width="3" height="2" class="k"/>
+    <rect x="22" y="14" width="2" height="1" class="w"/>
+    <!-- eye -->
+    <rect x="17" y="12" width="2" height="2" class="o"/>
+    <rect x="17" y="12" width="1" height="1" class="g"/>
+    <!-- legs frame 1 -->
+    <g class="f1">
+      <rect x="12" y="18" width="2" height="3" class="p"/>
+      <rect x="17" y="18" width="2" height="3" class="p"/>
+      <rect x="11" y="21" width="3" height="1" class="l"/>
+      <rect x="17" y="21" width="3" height="1" class="l"/>
+    </g>
+    <g class="f2">
+      <rect x="11" y="18" width="2" height="3" class="p"/>
+      <rect x="18" y="18" width="2" height="3" class="p"/>
+      <rect x="10" y="21" width="3" height="1" class="l"/>
+      <rect x="18" y="21" width="3" height="1" class="l"/>
+    </g>
+    <!-- tail geometric -->
+    <rect x="7" y="11" width="3" height="2" class="p"/>
+    <rect x="6" y="10" width="2" height="1" class="l"/>
+    <!-- head crest -->
+    <rect x="13" y="6" width="2" height="2" class="p"/>
+    <rect x="13" y="5" width="2" height="1" class="g"/>
+  </g>
+  <!-- digital sparkles -->
+  <rect class="f1" x="24" y="8" width="1" height="1" class="g"/>
+  <rect class="f2" x="7" y="7" width="1" height="1" class="g"/>
+  <rect x="11" y="23" width="10" height="1" fill="#4C1D95" opacity=".6"/>
+</svg>

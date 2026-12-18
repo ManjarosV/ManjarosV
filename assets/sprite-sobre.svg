@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <defs><style>
+    .o{fill:#0F0F1B}.p{fill:#7C3AED}.l{fill:#A78BFA}.w{fill:#EDE9FE}.g{fill:#22C55E}.k{fill:#F472B6}
+    .f1{animation:step 0.6s steps(1,end) infinite}.f2{animation:step 0.6s steps(1,end) infinite reverse}
+    @keyframes step{0%,50%{opacity:1}50.1%,100%{opacity:0}}
+    .bob{animation:bob 0.6s steps(2,end) infinite}
+    @keyframes bob{0%,50%{transform:translateY(0)}50.1%,100%{transform:translateY(-1px)}}
+  </style></defs>
+  <g class="bob">
+    <!-- body (neutral companion) -->
+    <rect x="12" y="10" width="8" height="2" class="p"/>
+    <rect x="10" y="12" width="12" height="6" class="p"/>
+    <rect x="11" y="13" width="10" height="4" class="l"/>
+    <!-- eyes -->
+    <rect x="12" y="14" width="2" height="2" class="o"/>
+    <rect x="18" y="14" width="2" height="2" class="o"/>
+    <rect x="12" y="14" width="1" height="1" class="w"/>
+    <rect x="18" y="14" width="1" height="1" class="w"/>
+    <!-- blush -->
+    <rect x="11" y="16" width="1" height="1" class="k"/>
+    <rect x="20" y="16" width="1" height="1" class="k"/>
+    <!-- ears -->
+    <rect x="10" y="9" width="2" height="3" class="p"/>
+    <rect x="20" y="9" width="2" height="3" class="p"/>
+    <rect x="11" y="10" width="1" height="1" class="l"/>
+    <rect x="20" y="10" width="1" height="1" class="l"/>
+    <!-- feet frame 1 -->
+    <g class="f1">
+      <rect x="11" y="18" width="3" height="2" class="p"/>
+      <rect x="18" y="18" width="3" height="2" class="p"/>
+      <rect x="10" y="20" width="3" height="1" class="l"/>
+      <rect x="19" y="20" width="3" height="1" class="l"/>
+    </g>
+    <!-- feet frame 2 (walking) -->
+    <g class="f2">
+      <rect x="10" y="18" width="3" height="2" class="p"/>
+      <rect x="19" y="18" width="3" height="2" class="p"/>
+      <rect x="9" y="20" width="3" height="1" class="l"/>
+      <rect x="20" y="20" width="3" height="1" class="l"/>
+    </g>
+    <!-- tail -->
+    <rect x="22" y="14" width="2" height="1" class="p"/>
+    <rect x="23" y="13" width="2" height="1" class="l"/>
+  </g>
+  <!-- shadow -->
+  <rect x="11" y="22" width="10" height="1" fill="#4C1D95" opacity=".6"/>
+</svg>
