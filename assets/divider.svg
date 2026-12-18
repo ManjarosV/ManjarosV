@@ -1,8 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="20" viewBox="0 0 800 20" role="img" aria-hidden="true">
-  <rect x="0" y="8" width="370" height="4" fill="#1A1A1A" opacity="0.15"/>
-  <rect x="430" y="8" width="370" height="4" fill="#1A1A1A" opacity="0.15"/>
-  <circle cx="400" cy="10" r="8" fill="#F8F8E8" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M392 10 h16" stroke="#1A1A1A" stroke-width="2"/>
-  <path d="M392 10 a8 8 0 0 1 16 0" fill="#E43B44"/>
-  <circle cx="400" cy="10" r="3" fill="#FFFFFF" stroke="#1A1A1A" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="24" viewBox="0 0 800 24" role="img" aria-label="divisor">
+  <defs><pattern id="d" x="0" y="0" width="16" height="8" patternUnits="userSpaceOnUse"><rect x="0" y="3" width="6" height="2" fill="#A04A8A"/><rect x="8" y="3" width="2" height="2" fill="#F28BB2"/></pattern></defs>
+  <rect y="8" width="800" height="8" fill="url(#d)"/>
+  <g transform="translate(388,4)"><rect x="4" y="0" width="4" height="4" fill="#FFD54F"/><rect x="0" y="4" width="12" height="4" fill="#FFD54F"/><rect x="4" y="8" width="4" height="4" fill="#FFD54F"/><rect x="4" y="4" width="4" height="4" fill="#FFF5FA"/></g>
 </svg>
