@@ -1,135 +1,95 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="800" alt="Banner Pokédex de Manjaros — Porygon2, Lv.21, HP 42/42, Full Stack Dev UI/UX Cybersec" />
-
-<br/>
-<br/>
-
-<img src="./assets/sec-01-sobre.svg" width="800" alt="Seção 01/05 — Sobre" />
+<img src="./assets/hero.svg" width="100%" alt="Banner em estilo Pokédex: Manjaros, desenvolvedor full stack, com sprite de Porygon2" />
 
 <br/>
 
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/sprite-sobre.svg" width="148" alt="Sprite de Eevee, mascote da seção Sobre" />
-</td>
-<td valign="top">
-<img src="./assets/sobre-box.svg" width="630" alt="Sobre: Construo software que resolve atrito real (apps desktop, automações e interfaces web). Terreno principal Python e C++, com JavaScript/TypeScript quando o produto pede navegador. Estudo cibersegurança e práticas de UI limpa." />
-</td>
-</tr></table>
+`LOCAL: BRASIL` &nbsp;·&nbsp; `FOCO: DESKTOP + AUTOMAÇÃO + WEB` &nbsp;·&nbsp; `STATUS: ABERTO A PROPOSTAS`
 
-<br/>
+</div>
 
-<img src="./assets/divider.svg" width="800" alt="" />
+<p align="center"><img src="./assets/sprite-sobre.svg" width="148" alt="Sprite de Porygon" /></p>
+<img src="./assets/sec-01-sobre.svg" width="100%" alt="Seção 01 — Sobre" />
 
-<br/>
+Construo software que resolve atrito real: apps desktop, automações e interfaces web que fazem o trabalho sem pedir atenção extra.
 
-<img src="./assets/sec-02-stack.svg" width="800" alt="Seção 02/05 — Stack" />
+Meu terreno principal é Python e C++, com JavaScript/TypeScript quando o produto pede navegador. Trato interface como parte da engenharia, não como camada de tinta.
 
-<br/>
+No momento estudo cibersegurança e práticas de UI limpa, levando os dois para dentro dos projetos pessoais. Prefiro código que dá para manter.
 
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/sprite-stack.svg" width="148" alt="Sprite de Porygon, mascote da seção Stack" />
-</td>
-<td valign="top">
-<img src="./assets/stack-box.svg" width="630" alt="Status/Stack: Linguagens Python, C++, JavaScript, TypeScript. Interface HTML, CSS, UI/UX, prototipagem. Desktop apps nativos, automação, tooling. Ambiente Linux, Git, shell, Docker. Estudando cibersegurança, hardening, UI limpa." />
-</td>
-</tr></table>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<br/>
+<p align="center"><img src="./assets/sprite-stack.svg" width="148" alt="Sprite de Porygon" /></p>
+<img src="./assets/sec-02-stack.svg" width="100%" alt="Seção 02 — Stack" />
 
-<img src="./assets/divider.svg" width="800" alt="" />
+- **Linguagens:** Python, C++, JavaScript, TypeScript
+- **Interface:** HTML, CSS, UI/UX, prototipagem
+- **Desktop:** apps nativos, automação, tooling
+- **Ambiente:** Linux, Git, shell, Docker
+- **Estudando:** cibersegurança, hardening, UI limpa
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<img src="./assets/sec-03-projetos.svg" width="800" alt="Seção 03/05 — Projetos" />
+<p align="center"><img src="./assets/sprite-projetos.svg" width="148" alt="Sprite de Eevee" /></p>
+<img src="./assets/sec-03-projetos.svg" width="100%" alt="Seção 03 — Projetos" />
 
-<br/>
+<table>
+  <tr>
+    <td width="170" valign="top">
+      <strong>No.001</strong><br/>
+      <sub>TIPO: AÇO / ELÉTRICO</sub>
+    </td>
+    <td valign="top">
+      <strong>NebulaAI</strong><br/>
+      App desktop de IA em Python/PyQt6 com histórico local, fluxo de conversa em uma única tela e integração com modelos de linguagem sem depender de navegador.<br/>
+      <sub>Stack: Python · PyQt6 · integração com IA · armazenamento local</sub><br/>
+      <sub><a href="https://github.com/ManjarosV/NebulaAI">github.com/ManjarosV/NebulaAI</a></sub>
+    </td>
+  </tr>
+</table>
 
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/sprite-projetos.svg" width="148" alt="Sprite de Rotom, mascote da seção Projetos" />
-<br/><br/>
-<img src="./assets/preview-placeholder.svg" width="148" alt="Preview do projeto NebulaAI (substituir por GIF real)" />
-</td>
-<td valign="top">
-<img src="./assets/proj-nebulaai.svg" width="630" alt="Entrada Pokédex No.002 NEBULAAI — Tipo Psíquico/Elétrico. Assistente de IA com interface web. Uma camada de interface que tira o atrito de conversar com IA: entrada, contexto e resposta no mesmo fluxo. Stack: JavaScript, interface web, integração com IA. Status: ativo. github.com/ManjarosV/NebulaAI" />
-</td>
-</tr></table>
+<!-- Trocar pelo GIF real do NebulaAI rodando: salve como ./assets/preview-nebulaai.gif e descomente a linha abaixo -->
+<!-- <p align="center"><img src="./assets/preview-nebulaai.gif" width="100%" alt="Preview do NebulaAI em execução" /></p> -->
+<p align="center"><img src="./assets/preview-placeholder.svg" width="100%" alt="Preview do NebulaAI (substitua por GIF real)" /></p>
 
-<!-- Para trocar o preview do NebulaAI por GIF real:
-     1. Salve o GIF em ./assets/preview-nebulaai.gif
-     2. Substitua o <img src="./assets/preview-placeholder.svg" ...> acima por:
-        <img src="./assets/preview-nebulaai.gif" width="148" alt="Preview do NebulaAI rodando" />
--->
+<table>
+  <tr>
+    <td width="170" valign="top">
+      <strong>No.002</strong><br/>
+      <sub>TIPO: NORMAL / AÇO</sub>
+    </td>
+    <td valign="top">
+      <strong>ps5-interface</strong><br/>
+      Launcher de interface inspirado no PS5, com navegação por controle e detecção de jogos, focado em sensação de produto e fluidez sem depender de framework pesado.<br/>
+      <sub>Stack: JavaScript · CSS · HTML</sub><br/>
+      <sub><a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a> · <a href="https://github.com/ManjarosV/nebula-station">github.com/ManjarosV/nebula-station</a></sub>
+    </td>
+  </tr>
+</table>
 
-<br/>
+<!-- Trocar pelo GIF real da interface PS5 rodando: salve como ./assets/preview-ps5.gif e descomente a linha abaixo -->
+<!-- <p align="center"><img src="./assets/preview-ps5.gif" width="100%" alt="Preview da interface PS5 em execução" /></p> -->
+<p align="center"><img src="./assets/preview-placeholder.svg" width="100%" alt="Preview da interface PS5 (substitua por GIF real)" /></p>
 
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/preview-placeholder.svg" width="148" alt="Preview do projeto PS5 Interface (substituir por GIF real)" />
-</td>
-<td valign="top">
-<img src="./assets/proj-ps5.svg" width="630" alt="Entrada Pokédex No.003 PS5/NEBULA — Tipo Normal/Aço. Recriação de interface (UI study). Estudo de interface recriando a dashboard do PS5 no navegador: navegação, camadas e sensação de produto. Stack: JavaScript, CSS, HTML. Status: ativo. github.com/ManjarosV/ps5-interface e github.com/ManjarosV/nebula-station" />
-</td>
-</tr></table>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<!-- Para trocar o preview do PS5/Nebula por GIF real:
-     1. Salve o GIF em ./assets/preview-ps5.gif
-     2. Substitua o <img src="./assets/preview-placeholder.svg" ...> acima por:
-        <img src="./assets/preview-ps5.gif" width="148" alt="Preview da interface PS5 rodando" />
--->
+<p align="center"><img src="./assets/sprite-agora.svg" width="148" alt="Sprite de Magnemite" /></p>
+<img src="./assets/sec-04-agora.svg" width="100%" alt="Seção 04 — Agora" />
 
-<br/>
+- Lapidando o NebulaAI: menos atrito, mais fluxo.
+- Estudando cibersegurança na prática (hardening, análise, CTFs).
+- Construindo interfaces que parecem produto, não demo.
 
-<img src="./assets/divider.svg" width="800" alt="" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<br/>
+<p align="center"><img src="./assets/sprite-contato.svg" width="148" alt="Sprite de Rotom" /></p>
+<img src="./assets/sec-05-contato.svg" width="100%" alt="Seção 05 — Contato" />
 
-<img src="./assets/sec-04-agora.svg" width="800" alt="Seção 04/05 — Agora" />
+- **GitHub:** [github.com/ManjarosV](https://github.com/ManjarosV)
+- **LinkedIn:** [linkedin.com/in/gustavo-sousa-489666381](https://www.linkedin.com/in/gustavo-sousa-489666381/)
+- **Email:** [gustavosousaoliveiracup@gmail.com](mailto:gustavosousaoliveiracup@gmail.com)
 
-<br/>
-
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/sprite-agora.svg" width="148" alt="Sprite de Magnemite, mascote da seção Agora" />
-</td>
-<td valign="top">
-<img src="./assets/agora-box.svg" width="630" alt="Agora: Lapidando o NebulaAI. Estudando cibersegurança na prática. Construindo interfaces que parecem produto, não demo." />
-</td>
-</tr></table>
-
-<br/>
-
-<img src="./assets/divider.svg" width="800" alt="" />
-
-<br/>
-
-<img src="./assets/sec-05-contato.svg" width="800" alt="Seção 05/05 — Contato" />
-
-<br/>
-
-<table><tr>
-<td width="160" align="center" valign="top">
-<img src="./assets/sprite-contato.svg" width="148" alt="Sprite de Clefairy, mascote da seção Contato" />
-</td>
-<td valign="top">
-<a href="https://github.com/ManjarosV"><img src="./assets/contato-box.svg" width="630" alt="Menu de contato: GitHub github.com/ManjarosV, LinkedIn linkedin.com/in/gustavo-sousa-489666381, Email gustavosousaoliveiracup@gmail.com" /></a>
-</td>
-</tr></table>
-
-<br/>
-
-<sub>
-<a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" width="16" height="16" alt="GitHub" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="./assets/icon-linkedin.svg" width="16" height="16" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="mailto:gustavosousaoliveiracup@gmail.com"><img src="./assets/icon-email.svg" width="16" height="16" alt="Email" /></a>
-</sub>
-
-<br/>
-<br/>
-
-<img src="./assets/footer.svg" width="800" alt="Barra de status: SAVE OK — MANJAROS.DEV — Lv.21 — BRASIL — 2026" />
-
+<div align="center">
+  <br/>
+  <img src="./assets/footer.svg" width="100%" alt="Rodapé: SAVE OK — Manjaros 2026" />
 </div>
