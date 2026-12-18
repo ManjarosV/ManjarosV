@@ -1,98 +1,91 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="800" alt="ManjarosV - Kirby pixel art banner" />
+<img src="./assets/hero.svg" width="800" height="260" alt="Banner do perfil de ManjarosV com Kirby em pixel art" />
 
 <br/>
 
-<sub>desenvolvedor full-stack &nbsp;·&nbsp; Python &nbsp;·&nbsp; C++ &nbsp;·&nbsp; JS/TS &nbsp;·&nbsp; Brasil</sub>
+<sub>BR &nbsp;|&nbsp; DEV FULL-STACK &nbsp;|&nbsp; PYTHON / C++ / JS-TS / LINUX</sub>
 
 </div>
 
 <br/>
 
-<p align="center"><img src="./assets/sec-01-sobre.svg" width="800" alt="Seção 01 - Sobre" /></p>
+<img src="./assets/sec-01-sobre.svg" width="800" height="56" alt="Secao 01 Sobre" />
 
-<p align="center"><img src="./assets/sprite-sobre.svg" width="148" height="148" alt="Kirby acenando" /></p>
+Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps de desktop, automacoes e ferramentas web. Gosto de pegar um processo chato/manual e transformar em algo que roda sozinho, com interface clara e codigo que da pra manter.
 
-Sou o Gustavo (ManjarosV). Construo software que resolve atrito real: apps desktop, automações e interfaces web que fazem o trabalho sem pedir atenção extra.
+Trabalho principalmente com Python e C++ no desktop, e JS/TS quando o produto pede web. Meu foco e utilidade pratica: menos clique repetido, menos retrabalho, mais resultado.
 
-Meu terreno principal é Python e C++, com JavaScript/TypeScript quando o produto pede navegador. Gosto de interface como parte da engenharia, não como camada de tinta.
+<br/>
 
-No momento estudo cibersegurança e práticas de UI limpa, levando os dois para dentro dos projetos pessoais. Prefiro código que dá para manter a soluções que só impressionam na demo.
+<img src="./assets/sec-02-stack.svg" width="800" height="56" alt="Secao 02 Stack" />
 
-<p align="center"><img src="./assets/divider.svg" width="800" alt="" /></p>
+- **Desktop:** Python, PyQt6, C++
+- **Web:** JavaScript, TypeScript, HTML, CSS
+- **Automacao e dados:** scripts, integracao de APIs, bots
+- **Ambiente:** Linux, Git, GitHub
 
-<p align="center"><img src="./assets/sec-02-stack.svg" width="800" alt="Seção 02 - Stack" /></p>
+<br/>
 
-<p align="center"><img src="./assets/sprite-stack.svg" width="148" height="148" alt="Kirby com estrela" /></p>
-
-- **Linguagens:** Python, C++, JavaScript, TypeScript
-- **Interface:** HTML, CSS, UI/UX, prototipagem
-- **Desktop:** apps nativos, automação, tooling
-- **Estudando:** cibersegurança e práticas de UI limpa
-
-<p align="center"><img src="./assets/divider.svg" width="800" alt="" /></p>
-
-<p align="center"><img src="./assets/sec-03-projetos.svg" width="800" alt="Seção 03 - Projetos" /></p>
-
-<p align="center"><img src="./assets/sprite-projetos.svg" width="148" height="148" alt="Kirby feliz" /></p>
+<img src="./assets/sec-03-projetos.svg" width="800" height="56" alt="Secao 03 Projetos" />
 
 <table>
 <tr>
-<td width="170" align="center" valign="top">
-<strong>No. 001</strong><br/><br/>
-<img src="./assets/badge-desktop.svg" alt="Desktop" /><br/>
-<img src="./assets/badge-python.svg" alt="Python" />
+<td width="50%" valign="top">
+
+<img src="./assets/no-001.svg" width="80" height="20" alt="Numero 001" /> **NebulaAI**
+
+<img src="./assets/badge-desktop.svg" width="84" height="24" alt="Tipo desktop" /> <img src="./assets/badge-python.svg" width="80" height="24" alt="Feito com Python" />
+
+App de desktop para centralizar fluxos de trabalho com IA em um lugar so. Feito para reduzir troca de contexto e acelerar tarefas repetidas do dia a dia.
+
+Tecnologias: Python, PyQt6.
+
+[Ver repositorio](https://github.com/ManjarosV/NebulaAI)
+
+<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do NebulaAI" />
+
 </td>
-<td valign="top">
-<strong>NebulaAI</strong><br/><br/>
-App desktop de IA em Python/PyQt6 com histórico local, fluxo de conversa em uma única tela e integração com IA. Feito para uso diário, sem depender de aba de navegador.<br/><br/>
-<sub>Stack: Python · PyQt6 · integração com IA · armazenamento local</sub><br/>
-<sub>Repo: <a href="https://github.com/ManjarosV/NebulaAI">github.com/ManjarosV/NebulaAI</a></sub><br/><br/>
-<img src="./assets/preview-placeholder.svg" alt="Preview do NebulaAI (substitua por GIF real)" width="100%" />
+<td width="50%" valign="top">
+
+<img src="./assets/no-002.svg" width="80" height="20" alt="Numero 002" /> **ps5-interface**
+
+<img src="./assets/badge-web.svg" width="52" height="24" alt="Tipo web" /> <img src="./assets/badge-js.svg" width="68" height="24" alt="Feito com JavaScript" />
+
+Interface web inspirada na experiencia do console, com foco em navegacao fluida. Projeto para treinar front-end com interacoes e visual caprichado.
+
+Tecnologias: JavaScript, HTML, CSS.
+
+[Ver repositorio](https://github.com/ManjarosV/ps5-interface)
+
+<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do ps5-interface" />
+
 </td>
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="170" align="center" valign="top">
-<strong>No. 002</strong><br/><br/>
-<img src="./assets/badge-web.svg" alt="Web" /><br/>
-<img src="./assets/badge-js.svg" alt="JS/TS" />
-</td>
-<td valign="top">
-<strong>ps5-interface</strong><br/><br/>
-Launcher de interface inspirado no PS5, com navegação por controle e detecção de jogos. Foco em UX de sofá: direto, rápido e navegável sem mouse.<br/><br/>
-<sub>Stack: JavaScript · TypeScript · UI/UX</sub><br/>
-<sub>Repo: <a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a></sub><br/><br/>
-<img src="./assets/preview-placeholder.svg" alt="Preview do ps5-interface (substitua por GIF real)" width="100%" />
-</td>
-</tr>
-</table>
+<br/>
 
-<p align="center"><img src="./assets/divider.svg" width="800" alt="" /></p>
+<img src="./assets/sec-04-agora.svg" width="800" height="56" alt="Secao 04 Agora" />
 
-<p align="center"><img src="./assets/sec-04-agora.svg" width="800" alt="Seção 04 - Agora" /></p>
+- Melhorando o **NebulaAI** (fluxos mais rapidos e UI mais limpa).
+- Polindo a **ps5-interface** (animacoes e detalhes de navegacao).
+- Estudando C++ e padroes de arquitetura para apps desktop.
 
-<p align="center"><img src="./assets/sprite-agora.svg" width="148" height="148" alt="Kirby estudando" /></p>
+<br/>
 
-- Polindo o **NebulaAI** (UX, estabilidade e fluxo de conversa)
-- Evoluindo o **ps5-interface** com navegação mais fluida
-- Estudando **cibersegurança** e aplicando no dia a dia dos projetos
+<img src="./assets/sec-05-contato.svg" width="800" height="56" alt="Secao 05 Contato" />
 
-<p align="center"><img src="./assets/divider.svg" width="800" alt="" /></p>
+<a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" width="32" height="32" alt="GitHub" /></a> &nbsp;
+<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="./assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn" /></a> &nbsp;
+<a href="mailto:gustavosousaoliveiracup@gmail.com"><img src="./assets/icon-email.svg" width="32" height="32" alt="Email" /></a>
 
-<p align="center"><img src="./assets/sec-05-contato.svg" width="800" alt="Seção 05 - Contato" /></p>
-
-<p align="center"><img src="./assets/sprite-contato.svg" width="148" height="148" alt="Kirby mandando coração" /></p>
-
-- **GitHub:** [github.com/ManjarosV](https://github.com/ManjarosV)
-- **LinkedIn:** [linkedin.com/in/gustavo-sousa-489666381](https://www.linkedin.com/in/gustavo-sousa-489666381/)
-- **Email:** [gustavosousaoliveiracup@gmail.com](mailto:gustavosousaoliveiracup@gmail.com)
+- GitHub: [github.com/ManjarosV](https://github.com/ManjarosV)
+- LinkedIn: [gustavo-sousa-489666381](https://www.linkedin.com/in/gustavo-sousa-489666381/)
+- Email: [gustavosousaoliveiracup@gmail.com](mailto:gustavosousaoliveiracup@gmail.com)
 
 <br/>
 
 <div align="center">
-  <img src="./assets/footer.svg" width="800" alt="ManjarosV 2026 - feito com café e pixel art" />
+  <img src="./assets/footer.svg" width="800" height="56" alt="Rodape do perfil" />
 </div>
