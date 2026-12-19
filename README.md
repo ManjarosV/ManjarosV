@@ -20,6 +20,16 @@ Trabalho principalmente com Python e C++ no desktop, e JS/TS quando o produto pe
 
 <img src="./assets/sec-02-stack.svg" width="800" height="56" alt="Secao 02 Stack" />
 
+<p>
+  <img src="./assets/badge-python.svg" width="80" height="24" alt="Python" />
+  <img src="./assets/badge-cpp.svg" width="52" height="24" alt="C++" />
+  <img src="./assets/badge-js.svg" width="68" height="24" alt="JS-TS" />
+  <img src="./assets/badge-linux.svg" width="68" height="24" alt="Linux" />
+  <img src="./assets/badge-desktop.svg" width="84" height="24" alt="Desktop" />
+  <img src="./assets/badge-web.svg" width="52" height="24" alt="Web" />
+  <img src="./assets/badge-auto.svg" width="104" height="24" alt="Automacao" />
+</p>
+
 - **Desktop:** Python, PyQt6, C++
 - **Web:** JavaScript, TypeScript, HTML, CSS
 - **Automacao e dados:** scripts, integracao de APIs, bots
@@ -33,17 +43,18 @@ Trabalho principalmente com Python e C++ no desktop, e JS/TS quando o produto pe
 <tr>
 <td width="50%" valign="top">
 
-<img src="./assets/no-001.svg" width="80" height="20" alt="Numero 001" /> **NebulaAI**
+<img src="./assets/no-001.svg" width="80" height="20" alt="Numero 001" /> **burgernovaxs.shop**
 
-<img src="./assets/badge-desktop.svg" width="84" height="24" alt="Tipo desktop" /> <img src="./assets/badge-python.svg" width="80" height="24" alt="Feito com Python" />
+<img src="./assets/badge-web.svg" width="52" height="24" alt="Tipo web" /> <img src="./assets/badge-js.svg" width="68" height="24" alt="Feito com JavaScript" />
 
-App de desktop para centralizar fluxos de trabalho com IA em um lugar so. Feito para reduzir troca de contexto e acelerar tarefas repetidas do dia a dia.
+Site e servidor local para uma sanduicheria fisica: cardapio digital e fluxo de pedidos no balcao. Feito para agilizar o atendimento e tirar o controle de pedidos do papel.
 
-Tecnologias: Python, PyQt6.
+Tecnologias: JavaScript, HTML, CSS, servidor local.  
+Status: em implantacao (lancamento na abertura da loja).
 
-[Ver repositorio](https://github.com/ManjarosV/NebulaAI)
+[Visitar site](https://burgernovaxs.shop)
 
-<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do NebulaAI" />
+<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do burgernovaxs.shop" />
 
 </td>
 <td width="50%" valign="top">
@@ -58,7 +69,7 @@ Tecnologias: JavaScript, HTML, CSS.
 
 [Ver repositorio](https://github.com/ManjarosV/ps5-interface)
 
-<img src="./assets/Animacao_GitHub.gif" width="100%" alt="Preview pendente do ps5-interface" />
+<img src="./assets/preview-placeholder.svg" width="100%" alt="Preview pendente do ps5-interface" />
 
 </td>
 </tr>
@@ -68,17 +79,19 @@ Tecnologias: JavaScript, HTML, CSS.
 
 <img src="./assets/sec-04-agora.svg" width="800" height="56" alt="Secao 04 Agora" />
 
-- Melhorando o **NebulaAI** (fluxos mais rapidos e UI mais limpa).
-- Polindo a **ps5-interface** (animacoes e detalhes de navegacao).
-- Estudando C++ e padroes de arquitetura para apps desktop.
+- <img src="./assets/bar-build.svg" width="96" height="16" alt="Progresso construindo" /> &nbsp; **burgernovaxs.shop** — ajustes finais e preparo para a abertura da loja.
+- <img src="./assets/bar-polish.svg" width="96" height="16" alt="Progresso polindo" /> &nbsp; **ps5-interface** — polindo animacoes e detalhes de navegacao.
+- <img src="./assets/bar-study.svg" width="96" height="16" alt="Progresso estudando" /> &nbsp; **Estudos** — C++ e padroes de arquitetura para apps desktop.
 
 <br/>
 
 <img src="./assets/sec-05-contato.svg" width="800" height="56" alt="Secao 05 Contato" />
 
-<a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" width="32" height="32" alt="GitHub" /></a> &nbsp;
-<a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="./assets/icon-linkedin.svg" width="32" height="32" alt="LinkedIn" /></a> &nbsp;
-<a href="mailto:gustavosousaoliveiracup@gmail.com"><img src="./assets/icon-email.svg" width="32" height="32" alt="Email" /></a>
+<p>
+  <a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" width="48" height="48" alt="GitHub" /></a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="./assets/icon-linkedin.svg" width="48" height="48" alt="LinkedIn" /></a> &nbsp;&nbsp;
+  <a href="mailto:gustavosousaoliveiracup@gmail.com"><img src="./assets/icon-email.svg" width="48" height="48" alt="Email" /></a>
+</p>
 
 - GitHub: [github.com/ManjarosV](https://github.com/ManjarosV)
 - LinkedIn: [gustavo-sousa-489666381](https://www.linkedin.com/in/gustavo-sousa-489666381/)
