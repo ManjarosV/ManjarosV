@@ -1,8 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="24" viewBox="0 0 800 24" role="img" aria-label="">
-  <rect x="0" y="8" width="800" height="4" fill="#5A2D82"/>
-  <rect x="384" y="4" width="8" height="8" fill="#FFD54F"/>
-  <rect x="396" y="4" width="8" height="8" fill="#FFD54F"/>
-  <rect x="408" y="4" width="8" height="8" fill="#FFD54F"/>
-  <rect x="392" y="0" width="8" height="4" fill="#FFD54F"/>
-  <rect x="400" y="12" width="8" height="4" fill="#FFD54F"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="16" viewBox="0 0 800 16" role="img" aria-label="Divisor">
+  <defs>
+    <style>
+      @keyframes drift{0%{transform:translateX(0)}100%{transform:translateX(40px)}}
+      @keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}
+      .d{animation:drift 8s linear infinite;}
+      .t1{animation:tw 2.2s ease-in-out infinite;}
+      .t2{animation:tw 2.2s ease-in-out infinite .8s;}
+      .t3{animation:tw 2.2s ease-in-out infinite 1.4s;}
+    </style>
+  </defs>
+  <rect x="20" y="7" width="760" height="2" fill="#5A2D82"/>
+  <g class="d">
+    <rect x="0" y="7" width="20" height="2" fill="#F08FB3" opacity="0.35"/>
+    <rect x="80" y="7" width="20" height="2" fill="#F08FB3" opacity="0.25"/>
+    <rect x="160" y="7" width="20" height="2" fill="#F08FB3" opacity="0.2"/>
+    <rect x="240" y="7" width="20" height="2" fill="#F08FB3" opacity="0.25"/>
+    <rect x="320" y="7" width="20" height="2" fill="#F08FB3" opacity="0.2"/>
+    <rect x="400" y="7" width="20" height="2" fill="#F08FB3" opacity="0.25"/>
+    <rect x="480" y="7" width="20" height="2" fill="#F08FB3" opacity="0.2"/>
+    <rect x="560" y="7" width="20" height="2" fill="#F08FB3" opacity="0.25"/>
+    <rect x="640" y="7" width="20" height="2" fill="#F08FB3" opacity="0.2"/>
+    <rect x="720" y="7" width="20" height="2" fill="#F08FB3" opacity="0.25"/>
+  </g>
+  <g class="t1"><rect x="392" y="4" width="4" height="4" fill="#F08FB3"/><rect x="404" y="4" width="4" height="4" fill="#F08FB3"/><rect x="398" y="2" width="4" height="8" fill="#FFB7D5"/></g>
+  <g class="t2"><rect x="120" y="6" width="3" height="3" fill="#C9A7FF"/></g>
+  <g class="t3"><rect x="680" y="6" width="3" height="3" fill="#C9A7FF"/></g>
 </svg>
