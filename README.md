@@ -73,7 +73,7 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
 <br/>
 
 <div align="center">
-  <sub>BR &nbsp;|&nbsp; DEV FULL-STACK &nbsp;|&nbsp; PYTHON / C++ / JS-TS / LINUX</sub>
+  <sub>BR &nbsp;|&nbsp; DEV FULL-STACK &nbsp;|&nbsp; PYTHON / C++ / JS-TS / LINUX / PENTESTER </sub>
 </div>
 
 <hr/>
