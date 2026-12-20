@@ -39,7 +39,7 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
       <sub><strong>Site:</strong> <a href="https://burgernovaxs.shop">burgernovaxs.shop</a></sub>
       <br/><br/>
       <a href="https://burgernovaxs.shop">
-        <img src="./assets/preview-burgernovaxs.gif" width="100%" alt="Preview do site BurgerNovaxs" />
+        <img src="./assets/preview-burgernovaxs.png" width="100%" alt="Preview do site BurgerNovaxs" />
       </a>
     </td>
     <td width="50%" valign="top">
