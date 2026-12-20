@@ -14,7 +14,7 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
 
 <img src="./assets/sec-01-sobre.svg" width="800" height="56" alt="Seção 01 - Sobre" />
 
-**Desenvolvedor de Software** | Python, C++, JS/TS | Apps desktop, automação e web
+**Cibersegurança & Desenvolvimento** | Python, C++, JS/TS | Segurança, automação e web
 
 <br/>
 
@@ -37,6 +37,10 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
       Sistema web completo de gestão para hamburgueria: cardápio digital, gestão de pedidos, painel da cozinha, atendimento da equipe e acompanhamento de entregas. Inclui integração com WhatsApp para recebimento e fluxo dos pedidos.<br/><br/>
       <sub><strong>Tecnologias:</strong> JavaScript, Node.js, HTML, CSS</sub><br/>
       <sub><strong>Site:</strong> <a href="https://burgernovaxs.shop">burgernovaxs.shop</a></sub>
+      <br/><br/>
+      <a href="https://burgernovaxs.shop">
+        <img src="./assets/preview-burgernovaxs.gif" width="100%" alt="Preview do site BurgerNovaxs" />
+      </a>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/no-002.svg" width="80" height="20" alt="Número 002" /><br/>
