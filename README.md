@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6e5fea9d-6438-4828-8ce7-fa26b7d8b8cc" />
 # ManjarosV - Perfil GitHub
 
 <div align="center">
@@ -65,8 +66,6 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
 - **GitHub:** [github.com/ManjarosV](https://github.com/ManjarosV)
 - **LinkedIn:** [gustavo-sousa-489666381](https://www.linkedin.com/in/gustavo-sousa-489666381/)
 - **Email:** [gustavosousaoliveiracup@gmail.com](mailto:gustavosousaoliveiracup@gmail.com)
-- **Site:** [burgernovaxs.shop](https://burgernovaxs.shop)
-
 <br/>
 
 <div align="center">
