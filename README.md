@@ -1,6 +1,4 @@
 
-# ManjarosV - Perfil GitHub
-
 <div align="center">
 
 <img src="./assets/hero.svg" width="800" height="260" alt="Banner do perfil de ManjarosV com Kirby em pixel art" />
