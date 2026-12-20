@@ -33,9 +33,10 @@ Sou o **Gustavo** (ManjaroSV). Construo software que resolve problema real: apps
   <tr>
     <td width="50%" valign="top">
       <img src="./assets/no-001.svg" width="80" height="20" alt="Número 001" /><br/>
-      <strong>NebulaAI</strong><br/><br/>
-      App de desktop de IA em Python/PyQt6 com histórico local, fluxo de conversa em uma única tela e integração com IA e armazenamento local. Feito para reduzir troca de contexto e acelerar tarefas repetidas do dia a dia.<br/><br/>
-      <sub><strong>Tecnologias:</strong> Python, PyQt6</sub>
+      <strong>BurgerNovaxs</strong><br/><br/>
+      Sistema web completo de gestão para hamburgueria: cardápio digital, gestão de pedidos, painel da cozinha, atendimento da equipe e acompanhamento de entregas. Inclui integração com WhatsApp para recebimento e fluxo dos pedidos.<br/><br/>
+      <sub><strong>Tecnologias:</strong> JavaScript, Node.js, HTML, CSS</sub><br/>
+      <sub><strong>Site:</strong> <a href="https://burgernovaxs.shop">burgernovaxs.shop</a></sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/no-002.svg" width="80" height="20" alt="Número 002" /><br/>
