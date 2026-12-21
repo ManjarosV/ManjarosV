@@ -1,11 +1,15 @@
-
 <div align="center">
 
 <img src="./assets/hero.svg" width="800" height="260" alt="Banner do perfil de ManjarosV com Kirby em pixel art" />
 
 <br/>
 
-<sub><code>cibersegurança</code> · <code>automação</code> · <code>desenvolvimento</code> · <code>linux</code></sub>
+<img src="./assets/status-bar.svg" width="800" height="34" alt="Status: Cibersegurança • Automação • Linux • Open to Work" />
+
+<br/>
+<br/>
+
+<sub><code>cibersegurança</code> &nbsp;·&nbsp; <code>automação</code> &nbsp;·&nbsp; <code>linux</code> &nbsp;·&nbsp; <code>python</code> &nbsp;·&nbsp; <code>web</code></sub>
 
 </div>
 
@@ -15,24 +19,26 @@
 
 <br/>
 
-Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança**, com base sólida em desenvolvimento para construir ferramentas úteis, entender sistemas a fundo e resolver problemas reais.
+Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança** — com base sólida em desenvolvimento para entender sistemas a fundo, automatizar tarefas e construir ferramentas úteis com mentalidade de defesa.
+
+> _Construir bem também é construir com segurança._
 
 <table>
   <tr>
     <td>🔐&nbsp;<strong>Foco</strong></td>
-    <td>Cibersegurança, análise e boas práticas de segurança</td>
+    <td>Cibersegurança (defesa, análise e boas práticas), automação e ferramentas úteis</td>
   </tr>
   <tr>
     <td>🛠️&nbsp;<strong>Na prática</strong></td>
-    <td>Automação, ferramentas desktop/web e scripts</td>
+    <td>Scripts, automação, apps desktop/web e projetos reais</td>
   </tr>
   <tr>
     <td>🐧&nbsp;<strong>Ambiente</strong></td>
-    <td>Linux, terminal, Git/GitHub</td>
+    <td>Linux, terminal, Git/GitHub e fluxo de trabalho hands-on</td>
   </tr>
   <tr>
     <td>🎯&nbsp;<strong>Objetivo</strong></td>
-    <td>Evoluir como profissional de segurança criando projetos reais</td>
+    <td>Construir soluções eficientes, seguras e com acabamento profissional</td>
   </tr>
 </table>
 
@@ -58,6 +64,11 @@ Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança**, com ba
 <img src="./assets/badge-desktop.svg" height="34" alt="Desktop" />&nbsp;
 <img src="./assets/badge-web.svg" height="34" alt="Web" />
 
+<br/>
+<br/>
+
+<sub>Ferramentas que eu uso para construir, automatizar e aprender na prática.</sub>
+
 </div>
 
 <br/>
@@ -78,17 +89,19 @@ Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança**, com ba
       <img src="./assets/no-001.svg" height="26" alt="No. 001" /><br/><br/>
       <strong>BurgerNovaxs</strong><br/>
       <sub>Sistema web completo para hamburgueria: cardápio digital, gestão de pedidos, painel da cozinha, equipe, entregas e integração com WhatsApp para atendimento e fluxo de pedidos.</sub><br/><br/>
-      <sub><strong>Tecnologias:</strong> JavaScript, Node.js, HTML, CSS</sub><br/>
-      <sub><strong>Site:</strong> <a href="https://burgernovaxs.shop">burgernovaxs.shop</a></sub><br/><br/>
+      <sub><strong>Stack:</strong> JavaScript · Node.js · HTML · CSS</sub><br/>
+      <sub><strong>Status:</strong> <code>live</code> &nbsp;·&nbsp; <strong>Site:</strong> <a href="https://burgernovaxs.shop">burgernovaxs.shop</a></sub><br/><br/>
       <a href="https://burgernovaxs.shop">
         <img src="./assets/preview-burgernovaxs.png" width="100%" alt="Preview do site BurgerNovaxs" />
       </a>
+      <br/>
+      <sub>↳ Clique na imagem para abrir o site.</sub>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/no-002.svg" height="26" alt="No. 002" /><br/><br/>
       <strong>ps5-interface</strong><br/>
-      <sub>Interface inspirada no console PS5 para organizar e abrir jogos/atalhos em uma única tela. Feita para navegação direta, com foco em experiência e fluidez.</sub><br/><br/>
-      <sub><strong>Tecnologias:</strong> JavaScript, HTML, CSS</sub><br/>
+      <sub>Interface inspirada no console PS5 para organizar e abrir jogos/atalhos em uma única tela. Foco em navegação direta, experiência e fluidez.</sub><br/><br/>
+      <sub><strong>Stack:</strong> JavaScript · HTML · CSS</sub><br/>
       <sub><strong>Repo:</strong> <a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a></sub>
     </td>
   </tr>
@@ -106,9 +119,10 @@ Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança**, com ba
 
 <br/>
 
-- 🔎 Aprofundando estudos em **cibersegurança** (fundamentos, práticas e laboratório)
-- 🧪 Aplicando segurança no desenvolvimento de projetos reais
-- ⚙️ Construindo ferramentas e automações em **Python** e ambiente **Linux**
+- 🔎 Aprofundando estudos em **cibersegurança** (fundamentos, defesa e laboratório prático)
+- 🧪 Aplicando segurança no desenvolvimento de projetos reais (boas práticas desde o código)
+- ⚙️ Construindo ferramentas e automações em **Python** no ecossistema **Linux**
+- 📚 Consolidando base em redes, sistemas e análise para evoluir com consistência
 
 <br/>
 
@@ -124,13 +138,22 @@ Sou o **Gustavo** (ManjaroSV). Meu foco principal é **cibersegurança**, com ba
 
 <div align="center">
 
-<a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" width="72" height="64" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/gustavo-a-5a0085377/"><img src="./assets/icon-linkedin.svg" width="72" height="64" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:manjarosv@proton.me"><img src="./assets/icon-email.svg" width="72" height="64" alt="E-mail" /></a>
+<a href="https://github.com/ManjarosV">
+  <img src="./assets/icon-github.svg" width="56" height="56" alt="GitHub" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/gustavo-a-5a0085377/">
+  <img src="./assets/icon-linkedin.svg" width="56" height="56" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;&nbsp;
+<a href="mailto:manjarosv@proton.me">
+  <img src="./assets/icon-email.svg" width="56" height="56" alt="Email" />
+</a>
 
 <br/>
 <br/>
 
+<sub><strong>Aberto a conexões, colaborações e oportunidades na área de segurança.</strong></sub><br/>
 <sub><a href="https://github.com/ManjarosV">github.com/ManjarosV</a> · <a href="https://www.linkedin.com/in/gustavo-a-5a0085377/">LinkedIn</a> · <a href="mailto:manjarosv@proton.me">manjarosv@proton.me</a></sub>
 
 </div>
