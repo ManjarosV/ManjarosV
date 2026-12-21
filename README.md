@@ -54,39 +54,26 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-  <img src="./assets/about-panel.svg" width="100%" alt="Painel sobre — missão, princípio e objetivo" />
+  <img src="./assets/about-panel.svg" width="100%" alt="Painel sobre — terminal card" />
 </div>
 
 <br/>
 
 <img src="./assets/sec-02-stack.svg" width="100%" alt="Seção 02 — Stack" />
 
-<br/>
-
 <div align="center">
-
-<sub><strong>LINGUAGENS</strong></sub>
-
-<br/>
-<br/>
-
-<img src="./assets/badge-python.svg" height="34" alt="Python" />&nbsp;
-<img src="./assets/badge-cpp.svg" height="34" alt="C++" />&nbsp;
-<img src="./assets/badge-js.svg" height="34" alt="JavaScript" />
-
-<br/>
-<br/>
-
-<sub><strong>O QUE EU CURTO CONSTRUIR</strong></sub>
-
-<br/>
-<br/>
-
-<img src="./assets/badge-linux.svg" height="34" alt="Linux" />&nbsp;
-<img src="./assets/badge-auto.svg" height="34" alt="Automação" />&nbsp;
-<img src="./assets/badge-git.svg" height="34" alt="Git" />&nbsp;
-<img src="./assets/badge-term.svg" height="34" alt="Terminal" />
-
+  <sub><strong>LINGUAGENS</strong></sub>
+  <br/>
+  <img src="./assets/badge-python.svg" height="34" alt="Python" />&nbsp;
+  <img src="./assets/badge-cpp.svg" height="34" alt="C++" />&nbsp;
+  <img src="./assets/badge-js.svg" height="34" alt="JavaScript" />
+  <br/>
+  <sub><strong>O QUE EU CURTO CONSTRUIR</strong></sub>
+  <br/>
+  <img src="./assets/badge-linux.svg" height="34" alt="Linux" />&nbsp;
+  <img src="./assets/badge-auto.svg" height="34" alt="Automação" />&nbsp;
+  <img src="./assets/badge-git.svg" height="34" alt="Git" />&nbsp;
+  <img src="./assets/badge-term.svg" height="34" alt="Terminal" />
 </div>
 
 <br/>
