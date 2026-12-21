@@ -163,7 +163,7 @@
   <text class="t msg" x="400" y="44" text-anchor="middle">OBRIGADO POR VISITAR
     <animate attributeName="fill" values="#F2EAF2;#FFD1E3;#F2EAF2" dur="3.5s" repeatCount="indefinite"/>
   </text>
-  <text class="t sub" x="400" y="66" text-anchor="middle">volte sempre ^^  ·  feito com dedicação</text>
+  <text class="t sub" x="400" y="66" text-anchor="middle">volte sempre ^^  ·  feito no capricho</text>
 
   <!-- right tiny sparkle -->
   <g transform="translate(730,48)">
