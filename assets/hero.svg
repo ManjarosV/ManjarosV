@@ -804,12 +804,7 @@
       <animate attributeName="opacity" values="0.012;0.038;0.012" dur="4.8s" repeatCount="indefinite"/>
       <animate attributeName="rx" values="210;225;210" dur="6s" repeatCount="indefinite"/>
     </ellipse>
-<text class="t tiny" x="84" y="172" fill="#A69AAF">CYBERSECURITY  ·  AUTOMATION  ·  LINUX  ·  PYTHON
-      <animate attributeName="opacity" values="0.68;1;0.68" dur="5s" repeatCount="indefinite"/>
-      <animate attributeName="fill" values="#9C90A6;#D8CBE0;#9C90A6" dur="6s" repeatCount="indefinite"/>
-      <tspan id="cursor-blink" data-name="cursor blink" fill="#F08FB3"> ▍<animate attributeName="opacity" values="1;0;1" keyTimes="0;0.5;1" dur="1s" repeatCount="indefinite"/></tspan>
-    </text>
-    
+
     <!-- subtitle sheen -->
     <g clip-path="url(#nameClip)">
       <rect x="-90" y="160" width="80" height="22" fill="url(#panelSweepGrad)" opacity="0.35">
@@ -881,30 +876,30 @@
   <!-- focus micro row -->
   <g opacity="0">
     <animate attributeName="opacity" values="0;1" dur="0.4s" begin="0.95s" fill="freeze"/>
-    <text class="t tiny" x="84" y="176" fill="#9E93AA">FOCO:</text>
-    <text class="t tiny" x="128" y="176" fill="#FFB7D5">
+    <text class="t tiny" x="84" y="172" fill="#9E93AA">FOCO:</text>
+    <text class="t tiny" x="128" y="172" fill="#FFB7D5">
       CIBERSEGURANÇA
       <animate attributeName="opacity" values="0.72;1;0.72" dur="3s" repeatCount="indefinite"/>
     </text>
-    <text class="t tiny" x="250" y="176" fill="#5A4A5E">·</text>
+    <text class="t tiny" x="250" y="172" fill="#5A4A5E">·</text>
     <g>
-      <rect x="258" y="165" width="46" height="14" rx="3" fill="#D9A6FF" opacity="0.06">
+      <rect x="258" y="161" width="46" height="14" rx="3" fill="#D9A6FF" opacity="0.06">
         <animate attributeName="opacity" values="0.03;0.12;0.03" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
       </rect>
-      <rect x="258" y="165" width="46" height="14" rx="3" fill="none" stroke="#D9A6FF" stroke-width="0.8" opacity="0.22">
+      <rect x="258" y="161" width="46" height="14" rx="3" fill="none" stroke="#D9A6FF" stroke-width="0.8" opacity="0.22">
         <animate attributeName="opacity" values="0.10;0.40;0.10" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
       </rect>
-      <text class="t tiny" x="262" y="176" fill="#D9A6FF">
+      <text class="t tiny" x="262" y="172" fill="#D9A6FF">
         DEFESA
         <animate attributeName="opacity" values="0.65;1;0.65" dur="2.8s" begin="0.2s" repeatCount="indefinite"/>
       </text>
     </g>
-    <text class="t tiny" x="318" y="176" fill="#5A4A5E">·</text>
-    <text class="t tiny" x="330" y="176" fill="#B8AFC6">AUTOMAÇÃO
+    <text class="t tiny" x="318" y="172" fill="#5A4A5E">·</text>
+    <text class="t tiny" x="330" y="172" fill="#B8AFC6">AUTOMAÇÃO
       <animate attributeName="opacity" values="0.68;1;0.68" dur="4.8s" begin="0.6s" repeatCount="indefinite"/>
     </text>
-    <text class="t tiny" x="414" y="176" fill="#5A4A5E">·</text>
-    <text class="t tiny" x="426" y="176" fill="#B8AFC6">LINUX
+    <text class="t tiny" x="414" y="172" fill="#5A4A5E">·</text>
+    <text class="t tiny" x="426" y="172" fill="#B8AFC6">LINUX
       <animate attributeName="opacity" values="0.68;1;0.68" dur="4.8s" begin="1.0s" repeatCount="indefinite"/>
     </text>
   </g>

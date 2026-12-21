@@ -54,7 +54,7 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-  <img src="./assets/about-panel.svg" width="800" alt="Painel sobre — missão, princípio e objetivo" />
+  <img src="./assets/about-panel.svg" width="100%" alt="Painel sobre — missão, princípio e objetivo" />
 </div>
 
 <br/>
