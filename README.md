@@ -19,42 +19,11 @@
 <br/>
 
 <div align="center">
-<img src="./assets/sec-01-sobre.svg" width="100%" alt="Seção 01 — Sobre" />
-
-<br/>
-
-Sou o **Gustavo** (ManjaroSV). Curto entender como as coisas funcionam de verdade — do hardware ao código. Por isso meu foco acabou virando **cibersegurança**: entender o sistema, achar o ponto fraco e aprender a defender do jeito certo.
-
-No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolver problema de verdade (não só de slide).
-
-<br/>
-
-> *Curioso por natureza, mão na massa por escolha.*
-
-<br/>
-
-<table>
-  <tr>
-    <td><strong>Foco</strong></td>
-    <td>Cibersegurança (base forte, prática de verdade e evolução constante)</td>
-  </tr>
-  <tr>
-    <td><strong>Jeito</strong></td>
-    <td>Curioso, direto e mão na massa — gosto de entender o porquê das coisas</td>
-  </tr>
-  <tr>
-    <td><strong>Base</strong></td>
-    <td>Python, C++, JavaScript/TypeScript, automação, Linux e web</td>
-  </tr>
-  <tr>
-    <td><strong>Interesses</strong></td>
-    <td>Segurança ofensiva/defensiva, automação, Linux, hardware e bastidores de como tudo funciona</td>
-  </tr>
-</table>
-
-<br/>
-
-  <img src="./assets/about-panel.svg" width="100%" alt="Painel sobre — terminal card" />
+  <img src="./assets/sec-01-sobre.svg" width="100%" alt="Seção 01 — Sobre" />
+  <br/><br/>
+  <img src="./assets/about-panel.svg" width="100%" alt="Sobre mim — terminal animado (Gustavo / ManjaroSV, cibersegurança e automação)" />
+  <br/>
+  <img src="./assets/about-details.svg" width="100%" alt="Detalhes — foco, jeito, base e interesses (terminal animado)" />
 </div>
 
 <br/>
@@ -78,11 +47,9 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-- 🔐 Cibersegurança na prática: testar, entender o risco e aprender a defender (em lab)
-- 🧠 Pegar bem a base de redes, sistemas e como as coisas rodam por baixo do capô
-- ⚙️ Criar automação/ferramenta em **Python** que ajude no dia a dia
-- 🐧 Linux no dia a dia — terminal aberto e curiosidade ligada
-- 💻 Tirar projeto do papel com capricho, não só "funcionando"
+<div align="center">
+  <img src="./assets/focus-list.svg" width="100%" alt="Foco agora — terminal animado" />
+</div>
 
 <br/>
 
@@ -146,10 +113,9 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-- 🔎 Botando a base de **cibersegurança** em dia (redes, sistemas e defesa na prática)
-- 🛠️ Montando lab e testando coisa de verdade pra aprender de verdade
-- ⚙️ Fazendo scripts e automações em **Python** no Linux quando dá pra facilitar a vida
-- 📚 Evoluindo um passo por vez, sem firula
+<div align="center">
+  <img src="./assets/now-list.svg" width="100%" alt="Agora — terminal animado" />
+</div>
 
 <br/>
 
