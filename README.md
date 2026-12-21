@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="800" alt="Hero banner — Gustavo / ManjaroSV" />
+  <img src="./assets/hero.svg" width="100%" alt="Hero banner — Gustavo / ManjaroSV" />
 </div>
 
 <br/>
@@ -13,13 +13,13 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="800" height="16" alt="" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
 <br/>
 
 <div align="center">
-<img src="./assets/sec-01-sobre.svg" width="800" height="56" alt="Seção 01 — Sobre" />
+<img src="./assets/sec-01-sobre.svg" width="100%" alt="Seção 01 — Sobre" />
 
 <br/>
 
@@ -59,7 +59,7 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-<img src="./assets/sec-02-stack.svg" width="800" height="56" alt="Seção 02 — Stack" />
+<img src="./assets/sec-02-stack.svg" width="100%" alt="Seção 02 — Stack" />
 
 <br/>
 
@@ -100,17 +100,18 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="800" height="16" alt="" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
 <br/>
 
-<img src="./assets/sec-03-projetos.svg" width="800" height="56" alt="Seção 03 — Projetos" />
+<img src="./assets/sec-03-projetos.svg" width="100%" alt="Seção 03 — Projetos" />
 
 <br/>
 
+<img src="./assets/no-001.svg" width="100%" alt="Projeto 001 — Portal PSX" />
+
 <div align="center">
-  <img src="./assets/no-001.svg" height="32" alt="001" />&nbsp;&nbsp;<strong>PORTAL PSX</strong><br/>
   <sub>Launcher de PC com cara de PS5: seus jogos e emuladores numa interface de console, no controle.</sub><br/>
   <sub><a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a></sub>
 </div>
@@ -118,7 +119,7 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 <br/>
 
 <div align="center">
-  <img src="./assets/feat-ps5.svg" width="800" alt="Featured Project — Portal PSX" />
+  <img src="./assets/feat-ps5.svg" width="100%" alt="Featured Project — Portal PSX" />
 </div>
 
 <br/>
@@ -131,33 +132,30 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/no-002.svg" height="32" alt="002" /><br/>
-      <strong>BurgerNovaXS</strong><br/>
-      <sub>Site de hamburgueria com vibe neon, cardápio e identidade visual própria.</sub><br/>
-      <sub><a href="https://burgernovaxs.com.br/">burgernovaxs.com.br</a></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <a href="https://burgernovaxs.com.br/">
-        <img src="./assets/preview-burgernovaxs.png" width="100%" alt="Preview do site BurgerNovaXS" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br/>
+<img src="./assets/no-002.svg" width="100%" alt="Projeto 002 — BurgerNovaXS" />
 
 <div align="center">
-  <img src="./assets/divider.svg" width="800" height="16" alt="" />
+  <sub>Site de hamburgueria com vibe neon, cardápio e identidade visual própria.</sub><br/>
+  <sub><a href="https://burgernovaxs.com.br/">burgernovaxs.com.br</a></sub>
 </div>
 
 <br/>
 
-<img src="./assets/sec-04-agora.svg" width="800" height="56" alt="Seção 04 — Agora" />
+<div align="center">
+  <a href="https://burgernovaxs.com.br/">
+    <img src="./assets/preview-burgernovaxs.png" width="100%" alt="Preview do site BurgerNovaXS" />
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+<br/>
+
+<img src="./assets/sec-04-agora.svg" width="100%" alt="Seção 04 — Agora" />
 
 <br/>
 
@@ -169,18 +167,18 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 <br/>
 
 <div align="center">
-  <img src="./assets/now-panel.svg" width="800" alt="Painel agora — foco atual" />
+  <img src="./assets/now-panel.svg" width="100%" alt="Painel agora — foco atual" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/divider.svg" width="800" height="16" alt="" />
+  <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
 <br/>
 
-<img src="./assets/sec-05-contato.svg" width="800" height="56" alt="Seção 05 — Contato" />
+<img src="./assets/sec-05-contato.svg" width="100%" alt="Seção 05 — Contato" />
 
 <br/>
 
@@ -193,4 +191,4 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <br/>
 
-<img src="./assets/footer.svg" width="800" height="56" alt="Rodapé" />
+<img src="./assets/footer.svg" width="100%" alt="Rodapé" />
