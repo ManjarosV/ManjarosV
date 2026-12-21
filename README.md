@@ -5,9 +5,9 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/ManjarosV"><img src="./assets/social-github.svg" height="36" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gustavo-a-5a0085377/"><img src="./assets/social-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="mailto:manjarosv@proton.me"><img src="./assets/social-email.svg" height="36" alt="Email" /></a>
+  <a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" height="36" alt="GitHub" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-a-5a0085377/"><img src="./assets/icon-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="mailto:manjarosv@proton.me"><img src="./assets/icon-email.svg" height="36" alt="Email" /></a>
 </div>
 
 <br/>
@@ -111,7 +111,8 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 
 <div align="center">
   <img src="./assets/no-001.svg" height="32" alt="001" />&nbsp;&nbsp;<strong>PORTAL PSX</strong><br/>
-  <sub>Loja virtual do PlayStation 5 com foco em conversão, experiência visual e UX.</sub>
+  <sub>Launcher de PC com cara de PS5: seus jogos e emuladores numa interface de console, no controle.</sub><br/>
+  <sub><a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a></sub>
 </div>
 
 <br/>
@@ -123,8 +124,8 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 <br/>
 
 <div align="center">
-  <a href="https://manjarosv.github.io/PS5/">
-    <img src="./assets/btn-preview.svg" height="42" alt="Ver projeto ao vivo" />
+  <a href="https://github.com/ManjarosV/ps5-interface">
+    <img src="./assets/btn-preview.svg" height="42" alt="Ver repositório" />
   </a>
 </div>
 
