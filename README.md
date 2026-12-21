@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://github.com/ManjarosV"><img src="./assets/icon-github.svg" height="36" alt="GitHub" /></a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/gustavo-a-5a0085377/"><img src="./assets/icon-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/"><img src="./assets/icon-linkedin.svg" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;
   <a href="mailto:manjarosv@proton.me"><img src="./assets/icon-email.svg" height="36" alt="Email" /></a>
 </div>
 
@@ -187,7 +187,7 @@ No caminho eu vou mexendo, testando e criando ferramenta/automação pra resolve
 <div align="center">
 
 <sub><strong>Tamo junto. Bora trocar ideia, montar algo ou falar de segurança.</strong></sub><br/>
-<sub><a href="https://github.com/ManjarosV">github.com/ManjarosV</a> · <a href="https://www.linkedin.com/in/gustavo-a-5a0085377/">LinkedIn</a> · <a href="mailto:manjarosv@proton.me">manjarosv@proton.me</a></sub>
+<sub><a href="https://github.com/ManjarosV">github.com/ManjarosV</a> · <a href="https://www.linkedin.com/in/gustavo-sousa-489666381/">LinkedIn</a> · <a href="mailto:manjarosv@proton.me">manjarosv@proton.me</a></sub>
 
 </div>
 
