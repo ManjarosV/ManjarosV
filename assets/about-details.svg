@@ -44,7 +44,6 @@
   <rect x="8" y="8" width="964" height="290" rx="8" class="frame"/>
   <rect x="11" y="11" width="958" height="284" rx="6" class="frame2"/>
 
-  <!-- title bar -->
   <rect x="18" y="18" width="944" height="28" rx="5" fill="#1A0326" stroke="#A200FF" stroke-opacity="0.3" stroke-width="1"/>
   <circle cx="34" cy="32" r="4.5" class="dot-r"/>
   <circle cx="48" cy="32" r="4.5" class="dot-y"/>
@@ -52,56 +51,45 @@
   <text class="title" x="490.0" y="36" text-anchor="middle">manjarosv@manjaro:~$ cat perfil.txt</text>
   <text class="path" x="950" y="36" text-anchor="end">~/perfil.txt</text>
 
-  <!-- inner panel -->
   <rect x="18" y="52" width="944" height="238" rx="4" class="inner"/>
   <rect x="18" y="52" width="944" height="238" rx="4" fill="url(#glow)" opacity="0.5"/>
 
-  <!-- scanline -->
   <g clip-path="url(#clipInner)">
     <rect class="scan" x="18" y="22" width="944" height="2" fill="#FF2FB3" opacity="0.07"/>
   </g>
 
-  <!-- content -->
   <g clip-path="url(#clipInner)">
     <g transform="translate(36,60)">
-    <g transform="translate(0,32)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.012;0.112" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,32;0,32;0,26" keyTimes="0;0.012;0.112" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,26)">
+      <animateTransform attributeName="transform" type="translate" values="0,32;0,32;0,26;0,26" keyTimes="0;0.012;0.112;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="cmd">❯ </tspan><tspan class="out">cat perfil.txt</tspan></text>
     </g>
-    <g transform="translate(0,62)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.139;0.239" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,62;0,62;0,56" keyTimes="0;0.139;0.239" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,56)">
+      <animateTransform attributeName="transform" type="translate" values="0,62;0,62;0,56;0,56" keyTimes="0;0.139;0.239;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="key">foco        </tspan><tspan class="val">cibersegurança (base forte, prática de verdade e evolução constante)</tspan></text>
     </g>
-    <g transform="translate(0,82)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.218;0.318" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,82;0,82;0,76" keyTimes="0;0.218;0.318" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,76)">
+      <animateTransform attributeName="transform" type="translate" values="0,82;0,82;0,76;0,76" keyTimes="0;0.218;0.318;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="key">jeito       </tspan><tspan class="val">curioso, direto e mão na massa — gosto de entender o porquê das coisas</tspan></text>
     </g>
-    <g transform="translate(0,102)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.297;0.397" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,102;0,102;0,96" keyTimes="0;0.297;0.397" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,96)">
+      <animateTransform attributeName="transform" type="translate" values="0,102;0,102;0,96;0,96" keyTimes="0;0.297;0.397;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="key">base        </tspan><tspan class="val">python, c++, js/ts, automação, linux e web</tspan></text>
     </g>
-    <g transform="translate(0,122)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.377;0.477" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,122;0,122;0,116" keyTimes="0;0.377;0.477" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,116)">
+      <animateTransform attributeName="transform" type="translate" values="0,122;0,122;0,116;0,116" keyTimes="0;0.377;0.477;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="key">interesses  </tspan><tspan class="val">segurança ofensiva/defensiva, automação, linux, hardware</tspan></text>
     </g>
-    <g transform="translate(0,142)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.424;0.524" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,142;0,142;0,136" keyTimes="0;0.424;0.524" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,136)">
+      <animateTransform attributeName="transform" type="translate" values="0,142;0,142;0,136;0,136" keyTimes="0;0.424;0.524;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="key">            </tspan><tspan class="val">e bastidores de como tudo funciona</tspan></text>
     </g>
-    <g transform="translate(0,170)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.536;0.636" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,170;0,170;0,164" keyTimes="0;0.536;0.636" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,164)">
+      <animateTransform attributeName="transform" type="translate" values="0,170;0,170;0,164;0,164" keyTimes="0;0.536;0.636;1" dur="6.3s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="dim">"curioso por natureza, mão na massa por escolha."</tspan></text>
     </g>
-    <g transform="translate(0,198)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.663;0.743" dur="6.3s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,198;0,198;0,192" keyTimes="0;0.663;0.743" dur="6.3s" fill="freeze"/>
+    <g transform="translate(0,192)">
+      <animateTransform attributeName="transform" type="translate" values="0,198;0,198;0,192;0,192" keyTimes="0;0.663;0.743;1" dur="6.3s" fill="freeze"/>
       <text class="t cmd" x="0" y="0">❯ <tspan class="cursor">_</tspan></text>
     </g>
     </g>

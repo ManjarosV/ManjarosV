@@ -44,7 +44,6 @@
   <rect x="8" y="8" width="964" height="248" rx="8" class="frame"/>
   <rect x="11" y="11" width="958" height="242" rx="6" class="frame2"/>
 
-  <!-- title bar -->
   <rect x="18" y="18" width="944" height="28" rx="5" fill="#1A0326" stroke="#A200FF" stroke-opacity="0.3" stroke-width="1"/>
   <circle cx="34" cy="32" r="4.5" class="dot-r"/>
   <circle cx="48" cy="32" r="4.5" class="dot-y"/>
@@ -52,46 +51,37 @@
   <text class="title" x="490.0" y="36" text-anchor="middle">manjarosv@manjaro:~$ cat agora.txt</text>
   <text class="path" x="950" y="36" text-anchor="end">~/agora.txt</text>
 
-  <!-- inner panel -->
   <rect x="18" y="52" width="944" height="196" rx="4" class="inner"/>
   <rect x="18" y="52" width="944" height="196" rx="4" fill="url(#glow)" opacity="0.5"/>
 
-  <!-- scanline -->
   <g clip-path="url(#clipInner)">
     <rect class="scan" x="18" y="22" width="944" height="2" fill="#FF2FB3" opacity="0.07"/>
   </g>
 
-  <!-- content -->
   <g clip-path="url(#clipInner)">
     <g transform="translate(36,60)">
-    <g transform="translate(0,32)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.013;0.113" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,32;0,32;0,26" keyTimes="0;0.013;0.113" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,26)">
+      <animateTransform attributeName="transform" type="translate" values="0,32;0,32;0,26;0,26" keyTimes="0;0.013;0.113;1" dur="6.0s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="cmd">❯ </tspan><tspan class="out">cat agora.txt</tspan></text>
     </g>
-    <g transform="translate(0,63)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.147;0.247" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,63;0,63;0,57" keyTimes="0;0.147;0.247" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,57)">
+      <animateTransform attributeName="transform" type="translate" values="0,63;0,63;0,57;0,57" keyTimes="0;0.147;0.247;1" dur="6.0s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="green">&gt; </tspan><tspan class="out">botando a base de cibersegurança em dia (redes, sistemas e defesa na prática)</tspan></text>
     </g>
-    <g transform="translate(0,84)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.230;0.330" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,84;0,84;0,78" keyTimes="0;0.230;0.330" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,78)">
+      <animateTransform attributeName="transform" type="translate" values="0,84;0,84;0,78;0,78" keyTimes="0;0.230;0.330;1" dur="6.0s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="green">&gt; </tspan><tspan class="out">montando lab e testando coisa de verdade pra aprender de verdade</tspan></text>
     </g>
-    <g transform="translate(0,105)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.313;0.413" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,105;0,105;0,99" keyTimes="0;0.313;0.413" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,99)">
+      <animateTransform attributeName="transform" type="translate" values="0,105;0,105;0,99;0,99" keyTimes="0;0.313;0.413;1" dur="6.0s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="green">&gt; </tspan><tspan class="out">fazendo scripts e automações em python no linux quando dá pra facilitar a vida</tspan></text>
     </g>
-    <g transform="translate(0,126)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.397;0.497" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,126;0,126;0,120" keyTimes="0;0.397;0.497" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,120)">
+      <animateTransform attributeName="transform" type="translate" values="0,126;0,126;0,120;0,120" keyTimes="0;0.397;0.497;1" dur="6.0s" fill="freeze"/>
       <text class="t" x="0" y="0"><tspan class="green">&gt; </tspan><tspan class="out">evoluindo um passo por vez, sem firula</tspan></text>
     </g>
-    <g transform="translate(0,155)" opacity="0">
-      <animate attributeName="opacity" values="0;0;1" keyTimes="0;0.530;0.610" dur="6.0s" fill="freeze"/>
-      <animateTransform attributeName="transform" type="translate" values="0,155;0,155;0,149" keyTimes="0;0.530;0.610" dur="6.0s" fill="freeze"/>
+    <g transform="translate(0,149)">
+      <animateTransform attributeName="transform" type="translate" values="0,155;0,155;0,149;0,149" keyTimes="0;0.530;0.610;1" dur="6.0s" fill="freeze"/>
       <text class="t cmd" x="0" y="0">❯ <tspan class="cursor">_</tspan></text>
     </g>
     </g>
