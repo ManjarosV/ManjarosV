@@ -87,7 +87,7 @@
 <br/>
 
 <div align="center">
-  <sub><strong>Nebula Station</strong> — evolução do launcher (instalador Windows, tema reativo)</sub><br/>
+  <sub><strong>Nebula Station</strong> — evolução do launcher (aberto e em navegação real)</sub><br/>
   <sub><a href="https://github.com/ManjarosV/nebula-station">github.com/ManjarosV/nebula-station</a></sub>
 </div>
 
@@ -95,7 +95,7 @@
 
 <div align="center">
   <a href="https://github.com/ManjarosV/nebula-station">
-    <img src="./assets/installer-nebula-station.gif" width="100%" alt="Preview do instalador Nebula Station" />
+    <img src="./assets/installer-nebula-station.gif" width="100%" alt="Demo do Nebula Station aberto" />
   </a>
 </div>
 
