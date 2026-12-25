@@ -86,6 +86,21 @@
 
 <br/>
 
+<div align="center">
+  <sub><strong>Nebula Station</strong> — evolução do launcher (instalador Windows, tema reativo)</sub><br/>
+  <sub><a href="https://github.com/ManjarosV/nebula-station">github.com/ManjarosV/nebula-station</a></sub>
+</div>
+
+<br/>
+
+<div align="center">
+  <a href="https://github.com/ManjarosV/nebula-station">
+    <img src="./assets/installer-nebula-station.gif" width="100%" alt="Preview do instalador Nebula Station" />
+  </a>
+</div>
+
+<br/>
+
 <img src="./assets/no-002.svg" width="100%" alt="Projeto 002 — BurgerNovaXS" />
 
 <div align="center">
