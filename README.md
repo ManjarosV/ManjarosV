@@ -66,20 +66,20 @@
 <img src="./assets/no-001.svg" width="100%" alt="Projeto 001 — Portal PSX" />
 
 <div align="center">
-  <sub>Launcher de PC com cara de PS5: seus jogos e emuladores numa interface de console, no controle.</sub><br/>
-  <sub><a href="https://github.com/ManjarosV/ps5-interface">github.com/ManjarosV/ps5-interface</a></sub>
+  <sub>O Nebula Launcher de PC com cara de PS5: seus jogos e emuladores numa interface de console, no controle.</sub><br/>
+  <sub><a href="https://github.com/ManjarosV/nebula-station">github.com/ManjarosV/nebula-station</a></sub>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="./assets/feat-ps5.svg" width="100%" alt="Featured Project — Portal PSX" />
+  <img src="./assets/feat-ps5.svg" width="100%" alt="Featured Project — Nebula Stat" />
 </div>
 
 <br/>
 
 <div align="center">
-  <a href="https://github.com/ManjarosV/ps5-interface">
+  <a href="https://github.com/ManjarosV/nebula-station">
     <img src="./assets/btn-preview.svg" height="42" alt="Ver repositório" />
   </a>
 </div>
